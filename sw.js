@@ -9,11 +9,11 @@ var DATEIEN = [
   'app.js',
   'questions.json',
   'manifest.webmanifest',
-  'img/logo.png',
-  'img/favicon.png',
-  'img/icon-192.png',
-  'img/icon-512.png',
-  'img/apple-touch-icon.png'
+  'logo.png',
+  'favicon.png',
+  'icon-192.png',
+  'icon-512.png',
+  'apple-touch-icon.png'
 ];
 
 self.addEventListener('install', function (e) {
