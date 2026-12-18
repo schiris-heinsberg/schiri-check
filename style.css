@@ -1,0 +1,243 @@
+/* =================================================================
+   Schiri-Check – Gestaltung nach CI-Handbuch KSA Heinsberg
+   Farben: nur #63755a, #546a4f, #93a190 (sparsam), Weiß, Schwarz
+   Schrift: Open Sans Bold (Titel) + Open Sans Regular (Text)
+   Infoflächen: dunkel, scharfe Ecken
+   ================================================================= */
+
+/* Schrift: Open Sans, falls auf dem Gerät installiert – sonst eine ähnliche Systemschrift */
+
+:root {
+  --gruen: #63755a;        /* Hauptfarbe */
+  --gruen-dunkel: #546a4f; /* zweiter Mähstreifen */
+  --gruen-hell: #93a190;   /* sparsam: Linien, Labels */
+  --weiss: #ffffff;
+  --schwarz: #000000;
+
+  --schrift: "Open Sans", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --text: 1.25rem;         /* 20 px Fließtext */
+  --abstand: 1.5rem;
+}
+
+* { box-sizing: border-box; border-radius: 0; }
+
+html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--schrift);
+  font-weight: 400;
+  font-size: var(--text);
+  line-height: 1.55;
+  color: var(--weiss);
+  background-color: var(--gruen);
+  /* Spielfeld von oben: Mähstreifen in den zwei CI-Grüntönen */
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--gruen) 0, var(--gruen) 72px,
+    var(--gruen-dunkel) 72px, var(--gruen-dunkel) 144px
+  );
+  background-attachment: fixed;
+}
+
+/* gedämpfte Spielfeldlinien: Mittellinie + Mittelkreis, sehr dezent */
+.feld {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: .22;
+  background:
+    linear-gradient(var(--gruen-hell), var(--gruen-hell)) center / 100% 3px no-repeat,
+    radial-gradient(circle at center, transparent 157px, var(--gruen-hell) 158px, var(--gruen-hell) 160px, transparent 161px);
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: calc(2rem + env(safe-area-inset-top)) 1.25rem calc(1.5rem + env(safe-area-inset-bottom));
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.screen { flex: 1 0 auto; }
+[hidden] { display: none !important; }
+
+/* ---------- Titel ---------- */
+.titel {
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  font-size: clamp(2.25rem, 9vw, 3.5rem);
+  line-height: 1.05;
+  letter-spacing: -.01em;
+  margin: 1rem 0 .5rem;
+}
+.titel-klein { font-size: clamp(1.75rem, 7vw, 2.5rem); margin-top: 2rem; }
+.untertitel {
+  text-align: center;
+  margin: 0 0 2.5rem;
+  font-size: 1.25rem;
+}
+
+/* ---------- Infoflächen: dunkel, eckig ---------- */
+.flaeche {
+  background: var(--schwarz);
+  color: var(--weiss);
+  padding: 1.5rem 1.5rem;
+  margin: 0 0 var(--abstand);
+}
+.flaeche-loesung { border-left: 6px solid var(--weiss); }
+
+.uebersicht {
+  text-align: center;
+  font-size: 1.375rem;
+}
+.uebersicht strong { font-weight: 700; }
+
+.text { margin: 0; font-size: var(--text); }
+.text-mitte { text-align: center; }
+.vorformatiert { white-space: pre-line; }   /* Zeilenumbrüche der Lösung erhalten */
+.leer { font-style: normal; color: var(--gruen-hell); }
+
+.label {
+  display: block;
+  font-weight: 700;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--gruen-hell);   /* #93a190 auf Schwarz: Kontrast 7,6 : 1 */
+  margin: 0 0 .6rem;
+}
+.label:focus { outline: none; }
+.label-aussen { color: var(--weiss); }
+.optional { text-transform: none; letter-spacing: 0; font-weight: 400; }
+
+/* ---------- Kopfzeile im Quiz ---------- */
+.kopfzeile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 1rem;
+}
+.fortschritt { font-weight: 700; font-size: 1.125rem; }
+
+/* ---------- Knöpfe ---------- */
+.knoepfe { display: grid; gap: 1rem; margin: 0 0 var(--abstand); }
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  width: 100%;
+  min-height: 4rem;               /* daumenfreundlich: 64 px */
+  padding: .9rem 1.25rem;
+  font: inherit;
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-align: center;
+  cursor: pointer;
+  border: 3px solid var(--weiss);
+  -webkit-tap-highlight-color: transparent;
+}
+.btn-hell   { background: var(--weiss);   color: var(--schwarz); }
+.btn-dunkel { background: var(--schwarz); color: var(--weiss); }
+.btn:hover  { outline: 3px solid var(--gruen-hell); outline-offset: 0; }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: .5; cursor: default; }
+
+.btn-gross { min-height: 5.5rem; font-size: 1.5rem; }
+.symbol { font-size: 1.9rem; line-height: 1; }
+
+.bewertung { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: var(--abstand); }
+.frage-bewertung { text-align: center; font-weight: 700; margin: .5rem 0 .75rem; }
+
+.btn-mikro { margin: 0 0 1rem; }
+.btn-mikro.aktiv { background: var(--weiss); color: var(--schwarz); }
+.btn-mikro.aktiv .mikro-symbol { animation: pulsieren 1.2s ease-in-out infinite; }
+@keyframes pulsieren { 50% { opacity: .35; } }
+
+/* Text-Links (unauffällige Aktionen) */
+.link {
+  background: none;
+  border: 0;
+  padding: .75rem .25rem;
+  min-height: 3rem;
+  color: var(--weiss);
+  font: inherit;
+  font-size: 1.125rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  cursor: pointer;
+}
+.link-zurueck { text-decoration: none; font-weight: 700; padding-left: 0; }
+#btn-reset { display: block; margin: 0 auto; }
+
+/* Tastatur-Fokus gut sichtbar */
+:focus-visible { outline: 4px solid var(--weiss); outline-offset: 3px; }
+.btn-hell:focus-visible { outline-color: var(--schwarz); outline-offset: -8px; }
+
+/* ---------- Eingabefeld ---------- */
+textarea {
+  display: block;
+  width: 100%;
+  min-height: 7rem;
+  padding: 1rem;
+  margin: 0 0 1rem;
+  font: inherit;
+  font-size: var(--text);
+  line-height: 1.5;
+  color: var(--weiss);
+  background: var(--schwarz);
+  border: 3px solid var(--gruen-hell);
+  resize: vertical;
+}
+textarea:focus { outline: none; border-color: var(--weiss); }
+
+/* ---------- Meldungen, Hinweise ---------- */
+.meldung { text-align: center; }
+
+.hinweise {
+  margin: 2.5rem 0 .5rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: center;
+}
+.hinweise p { margin: 0 0 .5rem; }
+
+/* ---------- Logo unten mittig, mit Freiraum ---------- */
+.logo-bereich {
+  display: flex;
+  justify-content: center;
+  padding: 2.5rem 0 1rem;
+}
+.logo { width: 112px; height: 112px; }   /* quadratisch → nicht verzerrt */
+
+/* ---------- Sicherheitsabfrage ---------- */
+dialog {
+  max-width: 30rem;
+  width: calc(100% - 2.5rem);
+  padding: 1.75rem 1.5rem 1rem;
+  background: var(--schwarz);
+  color: var(--weiss);
+  border: 3px solid var(--weiss);
+}
+dialog::backdrop { background: rgba(0, 0, 0, .7); }
+dialog .text { margin-bottom: 1.5rem; }
+dialog .label { color: var(--weiss); font-size: 1.25rem; }
+
+/* ---------- etwas größere Bildschirme ---------- */
+@media (min-width: 40rem) {
+  :root { --text: 1.3125rem; }    /* 21 px */
+  .flaeche { padding: 2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

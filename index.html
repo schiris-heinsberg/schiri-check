@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Schiri-Check</title>
+  <meta name="description" content="Regelfragen trainieren für Schiedsrichter:innen im Kreis Heinsberg.">
+  <meta name="theme-color" content="#546a4f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Schiri-Check">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="feld" aria-hidden="true"></div>
+
+  <main id="app">
+
+    <!-- ===== Startseite ===== -->
+    <section id="start" class="screen">
+      <h1 class="titel">Schiri-Check</h1>
+      <p class="untertitel">Regelfragen trainieren</p>
+
+      <div class="flaeche uebersicht" id="uebersicht" aria-live="polite">Fragen werden geladen …</div>
+
+      <div class="knoepfe">
+        <button type="button" class="btn btn-hell" id="btn-weiter" hidden></button>
+        <button type="button" class="btn btn-hell" id="btn-alle">Alle Fragen</button>
+        <button type="button" class="btn btn-dunkel" id="btn-fehler">Fehler wiederholen</button>
+      </div>
+
+      <p class="meldung flaeche" id="meldung" role="status" hidden></p>
+
+      <div class="hinweise">
+        <p>Feldverweis entspricht auch dem „Ausschluss“ bzw. „Verweis“.</p>
+        <p>Die hier angeführten Lösungen sowie ggf. aktuellere bzw. andere Regelauslegungen des DFB/der FIFA gelten als richtig.</p>
+      </div>
+
+      <button type="button" class="link" id="btn-reset">Fortschritt zurücksetzen</button>
+    </section>
+
+    <!-- ===== Frage ===== -->
+    <section id="quiz" class="screen" hidden>
+      <div class="kopfzeile">
+        <button type="button" class="link link-zurueck" id="btn-zurueck">← Start</button>
+        <span id="fortschritt" class="fortschritt" aria-live="polite"></span>
+      </div>
+
+      <article class="flaeche">
+        <h2 class="label" id="frage-label" tabindex="-1">Frage</h2>
+        <p class="text" id="frage-text"></p>
+      </article>
+
+      <!-- Schritt 1: eigene Antwort -->
+      <div id="eingabe">
+        <label for="antwort-feld" class="label label-aussen">Deine Antwort <span class="optional">(freiwillig)</span></label>
+        <textarea id="antwort-feld" rows="3" autocomplete="off" spellcheck="true"></textarea>
+        <button type="button" class="btn btn-dunkel btn-mikro" id="btn-mikro" hidden>
+          <svg class="mikro-symbol" aria-hidden="true" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><rect x="9" y="3" width="6" height="11"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg> <span id="mikro-text">Antwort diktieren</span>
+        </button>
+        <button type="button" class="btn btn-hell" id="btn-zeigen">Antwort zeigen</button>
+      </div>
+
+      <!-- Schritt 2: Vergleich und Selbstbewertung -->
+      <div id="aufloesung" hidden>
+        <div class="flaeche">
+          <h3 class="label">Deine Antwort</h3>
+          <p class="text vorformatiert" id="eigene-antwort"></p>
+        </div>
+        <div class="flaeche flaeche-loesung">
+          <h3 class="label">Lösung</h3>
+          <p class="text vorformatiert" id="loesung"></p>
+        </div>
+        <p class="frage-bewertung">Hast du es gewusst?</p>
+        <div class="bewertung">
+          <button type="button" class="btn btn-hell btn-gross" id="btn-richtig"><span class="symbol" aria-hidden="true">✓</span> Richtig</button>
+          <button type="button" class="btn btn-dunkel btn-gross" id="btn-falsch"><span class="symbol" aria-hidden="true">✗</span> Falsch</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Ende eines Durchgangs ===== -->
+    <section id="ende" class="screen" hidden>
+      <h2 class="titel titel-klein" id="ende-titel" tabindex="-1"></h2>
+      <p class="flaeche text-mitte" id="ende-text"></p>
+      <div class="knoepfe">
+        <button type="button" class="btn btn-hell" id="btn-ende-start">Zur Startseite</button>
+      </div>
+    </section>
+
+    <footer class="logo-bereich">
+      <img src="img/logo.png" alt="Fußball-Verband Mittelrhein – Kreis Heinsberg" width="400" height="400" class="logo">
+    </footer>
+  </main>
+
+  <!-- Sicherheitsabfrage -->
+  <dialog id="dialog-reset" aria-labelledby="dialog-titel">
+    <h2 id="dialog-titel" class="label">Fortschritt zurücksetzen?</h2>
+    <p class="text">Alle Bewertungen auf diesem Gerät werden gelöscht. Das kann man nicht rückgängig machen.</p>
+    <div class="knoepfe">
+      <button type="button" class="btn btn-hell" id="btn-reset-ja">Ja, zurücksetzen</button>
+      <button type="button" class="btn btn-dunkel" id="btn-reset-nein">Abbrechen</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

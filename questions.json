@@ -1,0 +1,1717 @@
+{
+    "katalog":  "Regelfragen 2025-26",
+    "erstellt":  "2026-12-18",
+    "anzahl":  285,
+    "fragen":  [
+                   {
+                       "id":  "7a058f8c14d2",
+                       "nr":  1,
+                       "frage":  "Ein Kreisligaspiel wird auf einem kleinen Kunstrasenplatz ausgetragen. Der Torwart hat den Ball im laufenden Spiel gefangen und will ihn nun abwerfen. Dabei sieht er, dass sein Torwart-Kollege auf der anderen Seite weit vor dem eigenen Tor steht. Mit einer weiten Ausholbewegung wirft er den Ball, ohne dass ihn jemand berührt, ins gegnerische Tor. Wie ist zu entscheiden?",
+                       "antwort":  "Abstoß"
+                   },
+                   {
+                       "id":  "ba7190139043",
+                       "nr":  2,
+                       "frage":  "Ein Abwehrspieler der Heimmannschaft führt den Ball im eigenen Strafraum mit dem Fuß. Plötzlich sind laute Rufe des Trainers der Heimmannschaft zu hören, die den Schiedsrichter in übelster Form beleidigen. Er unterbricht deshalb sofort das Spiel. Was ist zu entscheiden, und wo wird das Spiel anschließend fortgesetzt?",
+                       "antwort":  "Rote Karte für den Trainer\nIndirekter Freistoß auf der Seitenauslinie"
+                   },
+                   {
+                       "id":  "2e0c232be22e",
+                       "nr":  3,
+                       "frage":  "Der Stürmer des Gastvereins läuft allein auf das gegnerische Tor zu, umspielt den Torwart und schießt den Ball in Richtung des leeren Tores. Der auf dem Spielbericht stehende Physiotherapeut, der zuvor einen verletzten Verteidiger hinter dem Tor behandelt hat, sieht dies, läuft auf das Spielfeld und schießt den Ball unmittelbar vor Überschreiten der Torlinie ins Seitenaus und verhindert so ein Tor des Gegners. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Rote Karte für den Physiotherapeuten\nStrafstoß"
+                   },
+                   {
+                       "id":  "7ac655910ebe",
+                       "nr":  4,
+                       "frage":  "Im Verlauf der Verlängerung verlässt ein Spieler wegen einer Verletzung mit der Erlaubnis des Schiedsrichters das Spielfeld. Er befindet sich zum Zeitpunkt des Schlusspfiffs nicht auf dem Spielfeld. Der Spielführer meldet diesen Spieler dem Schiedsrichter als Schützen für das nun fällige Elfmeterschießen. Welche Entscheidung trifft der Schiedsrichter?",
+                       "antwort":  "Der Spieler ist teilnahmeberechtigt"
+                   },
+                   {
+                       "id":  "182d9983b87c",
+                       "nr":  5,
+                       "frage":  "Während des laufenden Spiels werden zwei Spieler der Heimmannschaft im eigenen Strafraum gegeneinander tätlich. Welche Entscheidung trifft der Schiedsrichter?",
+                       "antwort":  "Rote Karte für beide Spieler\nStrafstoß"
+                   },
+                   {
+                       "id":  "22e9871c52dd",
+                       "nr":  6,
+                       "frage":  "Der Schiedsrichter entscheidet kurz hinter der Mittellinie auf Abseits. Der indirekte Freistoß wird von der verteidigenden Mannschaft schnell ausgeführt und gelangt über den zu weit vor dem Tor stehenden Keeper direkt ins gegnerische Tor. Der Schiedsrichter hat bei der Ausführung des Freistoßes den Arm nicht hochgehalten. Welche Entscheidung trifft er nun?",
+                       "antwort":  "Wiederholung des indirekten Freistoßes"
+                   },
+                   {
+                       "id":  "1be019b1ec11",
+                       "nr":  7,
+                       "frage":  "Unmittelbar bevor der Spieler des Gastvereins einen Einwurf ausführen kann, verkürzt der Gegner die Distanz zum Einwerfer auf ca. einen Meter. Der Ball wird zwar korrekt eingeworfen, jedoch absichtlich und mit hoher Intensität gegen den Oberkörper des Gegners. Wie lautet die Entscheidung des Schiedsrichters?",
+                       "antwort":  "Verwarnung für den Spieler, der den Abstand verkürzt hat, Feldverweis für den Einwerfer\nIndirekter Freistoß für den Gastverein dort, wo der Abstand zum Einwerfer unerlaubt verkürzt wurde"
+                   },
+                   {
+                       "id":  "c28a47883545",
+                       "nr":  8,
+                       "frage":  "Ein Verteidiger kann den vom Angreifer auf das Tor geschossenen Ball auf der Torlinie in höchster Not mit dem Fuß wegschießen. Der Ball gelangt zu einem weiteren Angreifer, der ca. fünf Meter seitlich beim Schuss zwar im Abseits stand, aber zunächst nicht eingegriffen hatte. Dieser kommt nun jedoch an den Ball und erzielt ein Tor. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Indirekter Freistoß wo Abseitsstellung"
+                   },
+                   {
+                       "id":  "67126b7b38dc",
+                       "nr":  9,
+                       "frage":  "Der Trainer des Gastvereins betritt das Spielfeld, als ein Angreifer des Heimvereins auf Höhe der Mittellinie mit dem Ball an ihm vorbeiläuft. Der Trainer schießt diesem den Ball weg und verhindert so einen aussichtsreichen Angriff der gegnerischen Mannschaft. Wie reagiert der Referee?",
+                       "antwort":  "Feldverweis für den Trainer\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "ad194b5a0ace",
+                       "nr":  10,
+                       "frage":  "Schiedsrichter-Ball: Nachdem der Ball den Boden berührt hat und der beim Schiedsrichter stehende Spieler sich etwas Zeit lässt, läuft ein Gegenspieler, der zuvor vier Meter entfernt war, zum Ort der Ausführung, nimmt den Ball an, läuft auf das gegnerische Tor zu und erzielt ein Tor. Wie ist zu entscheiden?",
+                       "antwort":  "Abstoß"
+                   },
+                   {
+                       "id":  "dd69a2c6bb9a",
+                       "nr":  11,
+                       "frage":  "Strafstoß. Der Schütze stoppt unmittelbar vor dem Schuss ab, indem er die Schussbewegung kurz unterbricht. Der Torhüter bewegt sich allerdings auch deutlich vor der Ausführung nach vorne, hat keinen Fuß mehr auf der Torlinie und kann den geschossenen Ball zur Ecke abwehren. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung für den Schützen\nIndirekter Freistoß für die verteidigende Mannschaft am Elfmeterpunkt"
+                   },
+                   {
+                       "id":  "d9bf7d474962",
+                       "nr":  12,
+                       "frage":  "Ein Spieler verlässt das Spielfeld und versetzt einem Ordner hinter der Absperrung einen heftigen Stoß, da er sich von diesem beleidigt fühlte. Der Schiedsrichter sieht den Vorfall und unterbricht das laufende Spiel. Wie entscheidet er?",
+                       "antwort":  "Feldverweis\nIndirekter Freistoß auf der Seitenlinie wo der Spieler das Spielfeld verlassen hat."
+                   },
+                   {
+                       "id":  "e1bff79d5465",
+                       "nr":  13,
+                       "frage":  "Ein Angreifer läuft mit dem Ball allein in Richtung gegnerisches Tor. Knapp innerhalb des Strafraums versucht der Torwart zwar, den Ball zu spielen, trifft aber den Angreifer am Fuß, wodurch dieser zu Fall kommt. Der Ball gelangt nun zu einem Mitspieler des Angreifers, der ein korrektes Tor erzielt. Wie entscheidet der Schiedsrichter in puncto Persönlicher Strafe?",
+                       "antwort":  "Keine Persönliche Strafe"
+                   },
+                   {
+                       "id":  "a148f8ce1473",
+                       "nr":  14,
+                       "frage":  "Freistoß für die angreifende Mannschaft direkt vor dem Strafraum. Nach Stellen der zwei Verteidiger auf den vorgeschriebenen Abstand gibt der Schiedsrichter den Ball mit Pfiff frei. Unmittelbar bevor der Schütze den Ball spielt, läuft ein Angreifer näher als einen Meter zu den Verteidigern; der Freistoß wird direkt zum Torerfolg verwandelt. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "15dbbdfcc523",
+                       "nr":  15,
+                       "frage":  "Strafstoß für die Gastmannschaft. Um zu verhindern, dass Spieler beider Mannschaften mit in den Strafraum laufen, ruft der Schiedsrichter, während der Schütze anläuft: „Halt, stehen bleiben!“ Weil er den Zuruf des Schiedsrichters auf sich bezieht, stoppt der Schütze unmittelbar vor dem Schuss kurz ab. Der Schiedsrichter verwarnt nun den Schützen wegen unerlaubten Täuschens und setzt das Spiel mit indirektem Freistoß für den Gegner fort. Was wäre die richtige Entscheidung gewesen?",
+                       "antwort":  "Wiederholung des Strafstoßes"
+                   },
+                   {
+                       "id":  "de4bb75714c8",
+                       "nr":  16,
+                       "frage":  "Eine Mannschaft erzielt ein Tor. Sie hatte zum Zeitpunkt der Torerzielung einen zwölften Spieler auf dem Platz, der an der Torerzielung aber nicht unmittelbar beteiligt war. Der Schiedsrichter bemerkt dies unmittelbar nach der Torerzielung. Welche Entscheidungen trifft er?",
+                       "antwort":  "Verwarnung\nTor, Anstoß Meldung im Spielbericht (Regeländerung 23/24)"
+                   },
+                   {
+                       "id":  "6a574b8374a1",
+                       "nr":  17,
+                       "frage":  "Auf Höhe der Mittellinie befindet sich ein Angreifer in einer guten Angriffssituation und wird durch ein taktisches Foul eines bereits verwarnten Gegenspielers vom Ball getrennt. Der Schiedsrichter entscheidet auf Vorteil, da ein Mitspieler mit dem Ball weiter in Richtung gegnerisches Tor laufen kann. Wenige Sekunden später greift nun wieder derjenige Verteidiger ins Spiel ein, der zuvor das Foul begangen hatte. Er klärt den Ball regelgerecht zur Ecke. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Eckstoß"
+                   },
+                   {
+                       "id":  "790010c5f7a9",
+                       "nr":  18,
+                       "frage":  "Zum Ende der regulären Spielzeit zeigt der Schiedsrichter aufgrund von mehreren Zeitverzögerungen der Mannschaft A, die mit 1:0 führt, eine Nachspielzeit von sechs Minuten an. Im Laufe der Verlängerung schießt Mannschaft B in der 92. und 94. Minute zwei Treffer zur 2:1-Führung. Daraufhin bittet der Spielführer der Mannschaft B den Schiedsrichter, das Spiel nun zu beenden, da ja die vergeudete Spielzeit umgewandelt wurde in eine Führung. Lässt der Schiedsrichter sich auf diese Bitte ein?",
+                       "antwort":  "Nein"
+                   },
+                   {
+                       "id":  "271ba01b1920",
+                       "nr":  19,
+                       "frage":  "Ein Abwehrspieler spuckt aus seinem Strafraum heraus einen Gegenspieler an, der außerhalb des Spielfelds neben dem Tor hinter der Torlinie steht. Der Angreifer war kurz zuvor bei einem Zweikampf aus dem Spielfeld geraten. Der Abwehrspieler trifft seinen Gegenspieler nicht, das Spucken ist aber deutlich erkennbar und der Ball ist im Spiel. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Feldverweis\nStrafstoß"
+                   },
+                   {
+                       "id":  "13d4491ce072",
+                       "nr":  20,
+                       "frage":  "Ein Angreifer dringt in zentraler Position mit dem Ball am Fuß in den gegnerischen Strafraum ein und spielt den Ball am Keeper vorbei. Dieser versucht, durch einen Hechtsprung den Ball mit der Hand zu erreichen. Er verfehlt ihn jedoch knapp und bringt stattdessen mit seiner Hand den einschussbereiten Angreifer zu Fall. Ein weiterer Abwehrspieler hätte nicht mehr eingreifen können. Wie muss der Referee entscheiden?",
+                       "antwort":  "Verwarnung\nStrafstoß"
+                   },
+                   {
+                       "id":  "ca6b041cce2d",
+                       "nr":  21,
+                       "frage":  "Beim Elfmeterschießen schießt der fünfte Schütze den Ball an den rechten Torpfosten. Der zurückprallende Ball springt gegen den Rücken des Torwarts, der circa einen Meter vor der Torlinie liegt und sich bei der Ausführung deutlich zu früh mit beiden Füßen von der Torlinie nach vorne bewegt hatte. Von seinem Rücken prallt der Ball ins Tor. Entscheidung?",
+                       "antwort":  "Tor, nächster Schütze"
+                   },
+                   {
+                       "id":  "ab4d357c11ec",
+                       "nr":  22,
+                       "frage":  "Um sich seinen Oberschenkel tapen zu lassen, läuft ein Spieler an die Außenlinie, steht mit einem Bein außerhalb des Spielfelds und mit dem anderen Bein in Höhe der Mittellinie im Spielfeld. Als der Ball zu einem gegnerischen Stürmer kommt, stünde dieser im Abseits, es sei denn, dieser Verteidiger würde bei der Abseitsbewertung mitgezählt. Wie hat der Schiedsrichter zu entscheiden?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "0e822252797c",
+                       "nr":  23,
+                       "frage":  "Um sich seinen Oberschenkel tapen zu lassen, läuft ein Spieler an die Außenlinie, steht mit einem Bein außerhalb des Spielfelds und mit dem anderen Bein in Höhe der Mittellinie im Spielfeld. Nun gelangt der Ball in die Nähe des Spielers, der sich gerade das Tape anlegen lässt. Als der Ball in seine Nähe kommt, spielt er diesen und greift somit ins Spielgeschehen ein. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "1dcb364b708d",
+                       "nr":  24,
+                       "frage":  "In einer Spielruhe versetzt der Torwart seinem Gegenspieler einen Kopfstoß. Der neutrale Schiedsrichter-Assistent zeigt das Vergehen an, dieses Zeichen sieht der Schiedsrichter jedoch nicht und lässt das Spiel entsprechend der Unterbrechung fortsetzen. Als er wenige Sekunden später das Fahnenzeichen wahrnimmt, unterbricht er das Spiel erneut.",
+                       "antwort":  "Feldverweis\nSchiedsrichter-Ball"
+                   },
+                   {
+                       "id":  "1b50e521eac8",
+                       "nr":  25,
+                       "frage":  "Zur Ausführung des Strafstoßes legt sich der Spieler mit der Nr. 7 den Ball zurecht und gibt sich so als Schütze zu erkennen. Dann tritt er hinter den Teilkreis zurück. Nach dem Pfiff des Schiedsrichters läuft nun der Angreifer mit der Nr. 9 an und schießt den Ball ins Tor.",
+                       "antwort":  "Verwarnung\nIndirekter Freistoß auf der Strafstoßmarke"
+                   },
+                   {
+                       "id":  "f776315de14d",
+                       "nr":  26,
+                       "frage":  "Kurz vor dem Einlaufen erkennt der Schiedsrichter, dass der Spielführer eine Binde mit einer politischen Botschaft trägt. Daraufhin untersagt er ihm das Spielen mit dieser Binde. Der Spielführer zieht die Binde auch aus. Als jedoch in der 20. Minute der Ball auf sein Tor fliegt, erkennt der Schiedsrichter, dass jetzt der Torwart diese Binde trägt. Wie reagiert der Schiedsrichter?",
+                       "antwort":  "Verwarnung\nerneute Aufforderung die Binde abzulegen, Hinzuziehung des Mannschaftsverantwortlichen, in letzter Konsequenz Spielabbruch"
+                   },
+                   {
+                       "id":  "ff0600511450",
+                       "nr":  27,
+                       "frage":  "Bei einem Zweikampf nahe der Torlinie rutscht der Angreifer über die Torlinie neben dem Tor ins Aus. Der Verteidiger behält den Ball und spielt ihn zu seinem Torwart. In diesem Moment läuft der Angreifer wieder auf das Spielfeld, erreicht den Ball noch vor dem Torwart und erzielt ein Tor.",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "094cf60cabd4",
+                       "nr":  28,
+                       "frage":  "Etwa fünf Meter vor dem gegnerischen Tor kommt der Mittelstürmer des Heimvereins an den Ball und schießt diesen mit voller Wucht in den rechten Torwinkel. Auf der anderen Seite des Tores steht der Torhüter. Diesem wird durch einen im Abseits stehenden Angreifer die Sicht verdeckt. Allerdings hätte der Keeper den Ball ohnehin unter keinen Umständen erreichen können. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "0fae13726366",
+                       "nr":  29,
+                       "frage":  "Nach einem Foulspiel unmittelbar vor dem Strafraum wird der schuldige Verteidiger verwarnt. Der Stürmer wird behandelt und verlässt anschließend zur Weiterbehandlung das Spielfeld. Als der Schiedsrichter die Mauer gestellt hat, gibt der zuvor verletzte Stürmer das Zeichen, dass er doch wieder direkt am Spiel teilnehmen möchte. Lässt der Schiedsrichter dies zu?",
+                       "antwort":  "Ja"
+                   },
+                   {
+                       "id":  "da72d6d9a5c8",
+                       "nr":  30,
+                       "frage":  "Nach der korrekten Strafstoßausführung prallt der Ball gegen die Latte und von dort auf den Boden. Schütze und Torwart laufen zum Ball. Um zu verhindern, dass der Schütze den Ball ins Tor schießt, hält ihn der Torwart ca. 8 Meter vor dem Tor am Trikot fest.",
+                       "antwort":  "Strafstoß"
+                   },
+                   {
+                       "id":  "2e997eeabdf3",
+                       "nr":  31,
+                       "frage":  "Bei der Strafstoßausführung ist der Torwart mit keinem der Füße mehr auf oder über der Linie, sondern einen Meter davor. Der Schütze schießt den Ball über das Tor. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Abstoß"
+                   },
+                   {
+                       "id":  "9426106c92b9",
+                       "nr":  32,
+                       "frage":  "Unmittelbar vor Spielbeginn, beide Mannschaften haben schon Aufstellung für den Anstoß genommen, beleidigt ein Spieler der Mannschaft A den Schiedsrichter. In welcher Weise reagiert dieser? Und was ist zu beachten?",
+                       "antwort":  "Feldverweis\nAnstoß 1. Halbzeit Spieler darf ersetzt werden (Auswechselkontingent unberührt), Spielbeginn nicht verzögern"
+                   },
+                   {
+                       "id":  "302dff296d8c",
+                       "nr":  33,
+                       "frage":  "Nach einem Torerfolg läuft der Spieler in die Kurve, erklettert zwar nicht den Zaun, stellt sich aber auf eine Werbebande zwei Meter vor den Zuschauern und hält sich dabei am Fangnetz fest. Ist dieser Spieler durch den Schiedsrichter zu verwarnen?",
+                       "antwort":  "Nein"
+                   },
+                   {
+                       "id":  "93758a2935e5",
+                       "nr":  34,
+                       "frage":  "Ein Angreifer der Gastmannschaft wirft den Ball beim Einwurf bis in den gegnerischen Torraum. Dort ist ein Stürmer näher zur gegnerischen Torlinie postiert als der vorletzte Verteidiger und greift ins Spiel ein, indem er den Torwart angreift. Der Torwart versucht, an den Ball zu kommen, wird aber von dem Angreifer deutlich beeinflusst. So kann er den Ball nur berühren, bevor dieser im Tor landet. Wie muss der Schiedsrichter entscheiden?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "dfe26eb70d97",
+                       "nr":  35,
+                       "frage":  "Ein Angreifer entzieht sich einer Abseitsstellung, indem er sich in den Netzraum stellt. Obwohl die Spielsituation, die ihn zum Verlassen des Spielfelds veranlasste, noch nicht abgeschlossen ist, läuft dieser Spieler auf das Feld und verhindert durch ein unsportliches Handspiel außerhalb des Strafraums einen aussichtsreichen Angriff. Wie ist zu entscheiden?",
+                       "antwort":  "Verwarnung, Gelb/Rot\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "bc34c36f0311",
+                       "nr":  36,
+                       "frage":  "Ein Strafstoß wird vom Schützen verwandelt. Der Torwart holt den Ball aus dem Netz und wird sofort vom Schützen angelaufen. Der versucht, ihm den Ball aus den Händen zu reißen, da er eine schnelle Ausführung des Anstoßes möchte. Der Schiedsrichter schreitet ein, da der Stürmer nicht vom Torwart ablässt. Wie ist zu entscheiden?",
+                       "antwort":  "Verwarnung (Schütze)\nTor, Anstoß"
+                   },
+                   {
+                       "id":  "47cd966fff7f",
+                       "nr":  37,
+                       "frage":  "Ein Spieler ist gleichzeitig auch Trainer seiner Mannschaft. Dieser Spielertrainer wird wegen eines Handspiels auf der Torlinie zur Verhinderung eines Tores mit der Roten Karte des Feldes verwiesen. Nachdem er das Spielfeld verlassen hat, bleibt er auf der Spielerbank sitzen, um weiter als Trainer tätig zu sein. Wie muss der Schiedsrichter reagieren?",
+                       "antwort":  "Strafstoß Trainer muss Innenraum verlassen"
+                   },
+                   {
+                       "id":  "99a55a11d29f",
+                       "nr":  38,
+                       "frage":  "Ein Stürmer steht unmittelbar vor dem Torwart und verdeckt ihm die Sicht auf den Ball. Die beiden Akteure stehen am rechten Torpfosten. Währenddessen schießt ein anderer, nicht im Abseits stehender Stürmer am linken Pfosten den Ball kurz vor der Torlinie zum Torerfolg ein. Wie muss der Schiedsrichter entscheiden, wenn der Torwart keine Möglichkeit hatte, den Ball zu erreichen?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "1ae1453b4645",
+                       "nr":  39,
+                       "frage":  "Ein Abwehrspieler spielt den Ball mit dem Fuß kontrolliert zu seinem Torwart zurück. Der Ball wird auf seinem Weg von einem Angreifer nur leicht berührt und gelangt dann zum Torwart, der ihn mit der Hand aufnimmt. Entscheidung?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "6e3fc312ae56",
+                       "nr":  40,
+                       "frage":  "Nach einem rücksichtslosen Foulspiel durch die bereits verwarnte Nummer 6 will der Schiedsrichter diesen Spieler mit „Gelb/Rot“ des Feldes verweisen, erkennt aber im letzten Moment den Vorteil der gegnerischen Mannschaft und entscheidet auf „Weiterspielen“. Das Spiel verlagert sich in den Strafraum, der Spieler mit der Nummer 6 läuft der Aktion hinterher und klärt im Strafraum den Ball. Wie muss der Schiedsrichter entscheiden?",
+                       "antwort":  "Gelb/Rot\nIndirekter Freistoß im Strafraum"
+                   },
+                   {
+                       "id":  "43a35bc50b73",
+                       "nr":  41,
+                       "frage":  "Unmittelbar vor dem Halbzeitpfiff beleidigt ein Spieler der Mannschaft A seinen Gegenspieler. Dies wird vom Assistenten eindeutig wahrgenommen. Die Meldung an den Schiedsrichter erfolgt jedoch erst, nachdem dieser die erste Halbzeit abgepfiffen hat. Welche Sanktionen kann der Unparteiische aussprechen? Und wie ist das Spiel fortzusetzen?",
+                       "antwort":  "Feldverweis\nAnstoß zur 2. Halbzeit Beide Spielführer sind zu benachrichtigen."
+                   },
+                   {
+                       "id":  "a74fd5e3eb51",
+                       "nr":  42,
+                       "frage":  "Bei der Strafstoßausführung täuscht der Schütze unsportlich, indem er beim Schuss abstoppt und diesen unterbricht, um die Reaktion des Torwarts abzuwarten. Gleichzeitig waren jedoch der Torwart schon zu früh nach vorne und ein Abwehrspieler zu früh in den Strafraum gestartet. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung für den Schützen\nIndirekter Freistoß für die Verteidiger"
+                   },
+                   {
+                       "id":  "edd85078908b",
+                       "nr":  43,
+                       "frage":  "In der Halbzeitpause tauschen der Torwart und der Feldspieler ihre Positionen, ohne dass der Schiedsrichter darüber informiert wird. Der Unparteiische bemerkt den Tausch erst, als der neue Torwart kurz nach Beginn der zweiten Halbzeit den Ball fängt. Wie reagiert der Schiedsrichter?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "d7d086b6a8c5",
+                       "nr":  44,
+                       "frage":  "Nach einem Torerfolg zieht der Torschütze zunächst sein Hemd aus und wirft es auf den Boden. Anschließend verlässt er das Spielfeld und jubelt nach Erklettern des Zauns den Zuschauern zu. Wie muss der Schiedsrichter reagieren und entscheiden, wenn der Torschütze trotzdem noch ein identisches Trikot darunter trägt?",
+                       "antwort":  "Verwarnung, Gelb/Rot\nAnstoß"
+                   },
+                   {
+                       "id":  "75179e47d626",
+                       "nr":  45,
+                       "frage":  "Ein Schiedsrichter entscheidet auf einen Freistoß für die Angreifer 25 Meter vor dem Strafraum. Zudem verwarnt er den Abwehrspieler, weil dieser im Anschluss an den Pfiff heftig und unsportlich protestiert hat. Danach kommt der vermeintlich gefoulte Spieler des Gegners zum Schiedsrichter und sagt ihm, dass kein Foul vorlag. Entscheidung?",
+                       "antwort":  "Schiedsrichter-Ball Meldung Spielbericht Fair-Play-Verhalten"
+                   },
+                   {
+                       "id":  "67ffb07b1eb2",
+                       "nr":  46,
+                       "frage":  "Nach dem Schlusspfiff verlässt das Schiedsrichter-Team zusammen mit beiden Mannschaften das Spielfeld. Als fast alle Spieler sich bereits außerhalb des Spielfelds auf der Aschenbahn befinden, sieht der Schiedsrichter von dort, wie sich die zwei noch auf dem Spielfeld befindlichen Torhüter gegenseitig schlagen. Wie muss er reagieren?",
+                       "antwort":  "Meldung des Vorfalls, keine PS"
+                   },
+                   {
+                       "id":  "97818b94ac03",
+                       "nr":  47,
+                       "frage":  "Der Angreifer des Heimvereins kritisiert den Schiedsrichter in unsportlicher Weise, nachdem dieser im gegnerischen Strafraum auf Weiterspielen entschieden hat. Der Torhüter des Gastvereins ist verärgert über die Äußerung des Angreifers und schlägt ihm seine Faust an den Kopf. Wie entscheidet der Schiedsrichter, wenn das Spiel noch nicht unterbrochen ist?",
+                       "antwort":  "Verwarnung Angreifer, Feldverweis Torwart\nIndirekter Freistoß wo Unsportlichkeit"
+                   },
+                   {
+                       "id":  "6d43ca80a87d",
+                       "nr":  48,
+                       "frage":  "Bei der Ausführung eines Freistoßes schießt der Schütze aus Versehen den ca. sechs Meter entfernt stehenden Schiedsrichter an, von diesem prallt der Ball direkt zu ihm zurück. Nun spielt er erneut den Ball und flankt ihn vor das Tor. Entscheidung?",
+                       "antwort":  "Indirekter Freistoß am Ort der zweiten Ballberührung"
+                   },
+                   {
+                       "id":  "b55fc5f6ca9e",
+                       "nr":  49,
+                       "frage":  "Ein Balljunge läuft auf das Spielfeld und hält dort den Ball in der Nähe der Eckfahne auf. Weil der Ball ansonsten ins Toraus gegangen wäre, spielt der Balljunge ihn dem Torwart zu. Wie entscheidet der Schiedsrichter, wenn vor dem Balljungen zuletzt ein Angreifer im gegnerischen Strafraum am Ball war?",
+                       "antwort":  "Schiedsrichter-Ball wo Balljunge den Ball berührt"
+                   },
+                   {
+                       "id":  "81af7c7b9423",
+                       "nr":  50,
+                       "frage":  "Ein bereits ausgewechselter Spieler der Gastmannschaft wirft aus der Coaching- Zone dem wenige Meter entfernt stehenden Einwechselspieler der Heimmannschaft eine Wasserflasche heftig an den Körper. Der Schiedsrichter unterbricht das Spiel. Welche Persönliche Strafe spricht der Schiedsrichter aus und wie wird das Spiel fortgesetzt?",
+                       "antwort":  "Feldverweis\nSchiedsrichter-Ball Innenraumverweis"
+                   },
+                   {
+                       "id":  "6ad9a20a4765",
+                       "nr":  51,
+                       "frage":  "Als zwei A-Junioren-Teams nach dem Halbzeitpfiff des Referees schon im Kabinengang sind, beschwert sich ein bereits verwarnter Spieler lautstark beim Schiedsrichter darüber, dass der Halbzeitpfiff zu früh erfolgt sei. Entscheidung?",
+                       "antwort":  "Gelb-Rot\nSpielführer benachrichtigen"
+                   },
+                   {
+                       "id":  "33a032f1d871",
+                       "nr":  52,
+                       "frage":  "Der Angreifer dringt mit dem Ball am Fuß seitlich in den Strafraum ein. Ein Abwehrspieler nimmt einen Ersatzball, der zuvor schon wenige Meter ins Spielfeld gerollt war, aber das Spiel nicht beeinflusste, auf und wirft diesen in Richtung des Spielballs. Dieser wird vom Ersatzball zwar nicht getroffen, aber der Angreifer wird durch diese Aktion vom Spielball getrennt. Eine klare Torchance lag nicht vor. Entscheidungen?",
+                       "antwort":  "Verwarnung\nStrafstoß"
+                   },
+                   {
+                       "id":  "e4eb07f9c983",
+                       "nr":  53,
+                       "frage":  "Ein Betreuer des Heimvereins betritt kurz das Spielfeld, um einen Gegenstand vom Feld zu holen. Er behindert das Spiel nicht, wird aber von einem offenbar gereizten Spieler seiner eigenen Mannschaft heftig umgestoßen. Noch vor dem Pfiff des Schiedsrichters wird der Ball vom Torhüter ins Seitenaus geschossen. Wie entscheidet der Unparteiische?",
+                       "antwort":  "Feldverweis\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "0b40b49d20ff",
+                       "nr":  54,
+                       "frage":  "In einem Spiel ohne neutrale Assistenten geht der Schiedsrichter durch einen unglücklichen Zusammenprall in Strafraumnähe zu Boden und verliert den Blick auf das Spielgeschehen. Kurz darauf landet der Ball im Tor. Darf das Tor anerkannt werden, wenn der Schiedsrichter nicht sehen konnte, wie es erzielt wurde?",
+                       "antwort":  "Schiedsrichter-Ball Nein"
+                   },
+                   {
+                       "id":  "c277cbcab52a",
+                       "nr":  55,
+                       "frage":  "Ein Verteidiger will den Ball entlang der Seitenlinie zu seinem Stürmer spielen. Dabei trifft er den Schiedsrichter, von diesem prallt der Ball ins Seitenaus. Spielfortsetzung?",
+                       "antwort":  "Einwurf"
+                   },
+                   {
+                       "id":  "37263732cfeb",
+                       "nr":  56,
+                       "frage":  "Vor der Ausführung eines Strafstoßes bewegt sich der Torwart nicht nur mit einem, sondern mit beiden Beinen ca. einen Meter von der Linie nach vorne. Der Ball geht jedoch ohne jegliche Berührung und Beeinflussung durch den Torwart zwei Meter am Tor vorbei. Entscheidung des Schiedsrichters?",
+                       "antwort":  "Abstoß"
+                   },
+                   {
+                       "id":  "be7634d0fc98",
+                       "nr":  57,
+                       "frage":  "Der Torwart verlässt seinen Strafraum zum Spielfeld hin und bekommt von einem Mitspieler den Ball mit dem Fuß zugespielt. Er stoppt den Ball zunächst ebenfalls mit dem Fuß, spielt ihn dann weiter in den eigenen Strafraum und nimmt ihn nun – weil er von einem Angreifer bedrängt wird – mit den Händen auf. Entscheidung?",
+                       "antwort":  "Indirekter Freistoß, wo der Torwart den Ball in die Hand nimmt"
+                   },
+                   {
+                       "id":  "14058e4cd71d",
+                       "nr":  58,
+                       "frage":  "Ein Abwehrspieler kommt nach einem Zweikampf im Torraum zu Fall und fängt sich mit seinem Arm senkrecht auf dem Boden ab. Nun trifft der von einem Angreifer aus ca. sechs Metern geschossene Ball den Arm des Abwehrspielers, sodass der Ball nicht ins Tor fliegt, sondern knapp daran vorbei ins Aus. Spielfortsetzung?",
+                       "antwort":  "Eckstoß"
+                   },
+                   {
+                       "id":  "c77ccdf21ddf",
+                       "nr":  59,
+                       "frage":  "Ein Strafstoßschütze hat einen Pfiff wahrgenommen, der allerdings nicht vom Schiedsrichter, sondern von einem Zuschauer kam. Dennoch führt er den Strafstoß nun aus. Den schwach aufs Tor geschossenen Ball kann der Torwart sicher fangen und seinerseits mit einem schnell ausgeführten Abschlag einen vielversprechenden Konter für seine Mannschaft einleiten. Entscheidung des Schiedsrichters?",
+                       "antwort":  "Wiederholung des Strafstoßes"
+                   },
+                   {
+                       "id":  "5c592878d14e",
+                       "nr":  60,
+                       "frage":  "In einem Spiel der Oberliga schickt der Trainer vier Auswechselspieler zum Warmmachen. Zudem beordert er auch seinen Fitness-Coach in den Bereich. Er soll die Aufwärmübungen überwachen. Ist dies zulässig?",
+                       "antwort":  "Ja"
+                   },
+                   {
+                       "id":  "13ac69b60bff",
+                       "nr":  61,
+                       "frage":  "Um eine Flanke von der rechten Seite zu verhindern, grätscht ein Abwehrspieler innerhalb seines eigenen Strafraums mit langem Bein in Richtung Ball. Diesen spielt er jedoch nicht mit seinem Fuß, sondern mit seinem weit nach vorne ausgestreckten Arm. So verhindert der Verteidiger, dass der Ball zu einem weiteren Stürmer gelangt, der in sehr guter Position eine klare Torchance gehabt hätte. Entscheidungen des Schiedsrichters?",
+                       "antwort":  "Verwarnung\nStrafstoß (Reduzierung strafbar- unabsichtlich)"
+                   },
+                   {
+                       "id":  "a5134795b329",
+                       "nr":  62,
+                       "frage":  "In der 85. Minute gleicht der Heimverein zum 1 : 1 aus. Unmittelbar vor der Torerzielung stand ein Auswechselspieler des Heimvereins auf Höhe der Mittellinie ca. drei Meter jubelnd im Spielfeld. Der Schiedsrichter-Assistent hebt deshalb die Fahne und informiert den Schiedsrichter. Der erkennt das Tor nicht an, verwarnt den Spieler und gibt einen direkten Freistoß für den Gegner. Handelt er richtig? Falls nein, wie wäre die richtige Entscheidung?",
+                       "antwort":  "Verwarnung\nTor, Anstoß (Nein)"
+                   },
+                   {
+                       "id":  "aa2d10d96b0e",
+                       "nr":  63,
+                       "frage":  "Nach einer ereignisarmen ersten Halbzeit fallen in der zweiten Hälfte sechs Tore, das Spiel steht zum Ende der regulären Spielzeit 3 : 3. Muss der Unparteiische die Zeit, in der die Torerfolge jeweils ausgiebig gefeiert wurden, nachspielen lassen?",
+                       "antwort":  "Ja"
+                   },
+                   {
+                       "id":  "2134dcc2b0a1",
+                       "nr":  64,
+                       "frage":  "Elfmeterschießen in einem Pokalspiel: Der Coach der Heimmannschaft reklamiert mehrfach lautstark, weil er der Meinung ist, dass sich der gegnerische Torhüter zu früh nach vorne bewegt hat. Bereits in der ersten Halbzeit der regulären Spielzeit hatte der Trainer eine Gelbe Karte wegen Verlassens der Coachingzone gesehen. Wie muss der Schiedsrichter nun entscheiden?",
+                       "antwort":  "Verwarnung für den Trainer"
+                   },
+                   {
+                       "id":  "9310900aeccd",
+                       "nr":  65,
+                       "frage":  "Hinter dem eigenen Tor machen sich fünf Spieler der Gastmannschaft warm. Einer dieser Spieler beleidigt den Schiedsrichter. Weil dieser nicht erkennt, von wem die Beleidigung kam, geht er zum Trainer des Teams und bittet ihn um Namensnennung. Da der Trainer den Namen nicht nennt, stellt der Schiedsrichter nun ihn stellvertretend für den nicht zu eruierenden Spieler vom Platz. Handelt er hier richtig?",
+                       "antwort":  "Nein, da das Vergehen nicht aus dem Bereich der Coachingzone heraus erfolgte."
+                   },
+                   {
+                       "id":  "39bacb2a64d9",
+                       "nr":  66,
+                       "frage":  "Der Ersatztorwart, der auf der Auswechselbank sitzt, wirft während des laufenden Spiels eine Wasserflasche auf einen Spieler auf dem Spielfeld. Da der Schiedsrichter nicht erkannt hat, wer die Flasche geworfen hat, geht er zum Trainer der Mannschaft und bittet ihn um den Namen des Täters. Der Trainer verweigert jedoch eine Aussage. Wie reagiert der Referee?",
+                       "antwort":  "Feldverweis Trainer\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "1a9f394579e7",
+                       "nr":  67,
+                       "frage":  "Verärgert über die Entscheidung des Schiedsrichters schießt der Trainer einen Ersatzball auf das Spielfeld und stört so das laufende Spiel. Wie muss der Referee entscheiden?",
+                       "antwort":  "Feldverweis\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "65619a1f89ee",
+                       "nr":  68,
+                       "frage":  "Im Strafraum versucht der Verteidiger, den gegnerischen Stürmer zu stoppen. Beim Zweikampf um den Ball bedrängt er ihn und bringt ihn letztlich mit seinem Körper zu Fall. Der Schiedsrichter entscheidet auf Strafstoß. Welche Persönliche Strafe muss er aufgrund dieser „Notbremse“ verhängen?",
+                       "antwort":  "Verwarnung"
+                   },
+                   {
+                       "id":  "7be156119241",
+                       "nr":  69,
+                       "frage":  "Etwa zwölf Meter vor dem gegnerischen Tor weiß sich der Verteidiger im Zweikampf gegen den Stürmer nur noch zu helfen, indem er ihn durch ein Halten am Trikot zu Boden zieht. Wie muss der Schiedsrichter nun entscheiden?",
+                       "antwort":  "Feldverweis\nStrafstoß"
+                   },
+                   {
+                       "id":  "69e5e9fd7cb4",
+                       "nr":  70,
+                       "frage":  "Nach einem langen Pass auf den im Abseits stehenden Spieler kommt zunächst der Verteidiger an den Ball. Beim Versuch, den auf ihn zurollenden Ball wegzuschießen, rutscht der Spieler jedoch weg. Das Spielen des Balles verunglückt und der Ball gelangt zu dem zuvor im Abseits stehenden Angreifer. Entscheidung?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "ea00b5a0947a",
+                       "nr":  71,
+                       "frage":  "Ein langer Ball wird halbhoch auf den Außenstürmer gespielt, der sich allerdings im Abseits befindet. Der Verteidiger versucht, mit einem langen Spreizschritt noch an den Ball zu kommen, kann ihn aber nur leicht berühren. Der vom Verteidiger abgefälschte Ball gelangt nun zum zuvor im Abseits stehenden Angreifer. Entscheidung?",
+                       "antwort":  "Indirekter Freistoß wo Abseitsstellung"
+                   },
+                   {
+                       "id":  "226e224c7803",
+                       "nr":  72,
+                       "frage":  "Unmittelbar vor Ausführung des Strafstoßes springt der Torwart auf der Torlinie auf und ab und hängt sich sogar an die Torlatte, die zu schwingen beginnt. Was muss der Schiedsrichter unternehmen?",
+                       "antwort":  "Ausführung stoppen und TW ermahnen"
+                   },
+                   {
+                       "id":  "ff6f4b469639",
+                       "nr":  73,
+                       "frage":  "Der Schütze läuft zur Ausführung des Strafstoßes an und bleibt einen Meter vor dem Ball stehen. Er stoppt die Bewegung komplett ab, macht dann einen weiteren Schritt und schießt den Ball ins Tor. Wie muss der Unparteiische entscheiden?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "eadf0067239e",
+                       "nr":  74,
+                       "frage":  "Bei einem Pokalfinale ist das Schiedsrichter-Team nicht nur zu viert, sondern sogar zu fünft vertreten, da auch ein Ersatz-Schiedsrichter-Assistent zum Team gehört. Dieser erkennt in der zweiten Halbzeit einen Schlag der Nummer 3 gegen seinen Gegenspieler, der allen anderen Mitgliedern des Teams entgangen ist. Darf der Ersatz-Schiedsrichter-Assistent eingreifen?",
+                       "antwort":  "Ja, er muss eingreifen"
+                   },
+                   {
+                       "id":  "39332cb0f291",
+                       "nr":  75,
+                       "frage":  "Indirekter Freistoß für die angreifende Mannschaft circa 30 Meter vor dem Tor, der Gegner stellt eine Mauer. Als der Ball geschossen wird, läuft ein Spieler zu früh aus der Mauer heraus und hält den Ball mit der Hand hoch über seinem Kopf auf. Wie entscheidet der Referee?",
+                       "antwort":  "Verwarnung\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "7ced7e7066b0",
+                       "nr":  76,
+                       "frage":  "Ein Spieler kommt zum Schiedsrichter und teilt ihm mit, dass er soeben von einem Gegenspieler, den er auch benennt, rassistisch beleidigt worden ist. Kann der Schiedsrichter diesen Spieler vom Platz stellen? Was ist zu tun?",
+                       "antwort":  "Nein, Vorfall melden und beide Spielführer informieren"
+                   },
+                   {
+                       "id":  "f58f14d84f2d",
+                       "nr":  77,
+                       "frage":  "In einem Spiel der Kreisliga erhält ein bereits verwarnter Spieler nach einem weiteren verwarnungswürdigen Foulspiel einen Feldverweis auf Zeit. Dadurch reduziert sich die Zahl der Spieler auf weniger als sieben. Darf das Spiel fortgesetzt werden?",
+                       "antwort":  "Nein"
+                   },
+                   {
+                       "id":  "6bd06e7dbf57",
+                       "nr":  78,
+                       "frage":  "Muss der Schiedsrichter bei einem Elfmeterschießen zur Spielentscheidung über die Reihenfolge der Schützen informiert werden?",
+                       "antwort":  "Nein"
+                   },
+                   {
+                       "id":  "b4dab7e9d590",
+                       "nr":  79,
+                       "frage":  "Ein Spieler wird vom Schiedsrichter angewiesen, das Spielfeld zu verlassen und seine Schuhe zu wechseln. Als der Ball im Spiel ist, streitet sich der Spieler mit einem Fotografen außerhalb des Spielfelds und versetzt diesem im weiteren Verlauf einen heftigen Stoß. Der Schiedsrichter unterbricht aus diesem Grund das Spiel. Was ist zu tun?",
+                       "antwort":  "Feldverweis\nSchiedsrichter-Ball"
+                   },
+                   {
+                       "id":  "806e5452e2c9",
+                       "nr":  80,
+                       "frage":  "Ein Spieler schlägt aus Verärgerung über die Seitenlinie hinweg einen Mitspieler, der außerhalb des Feldes behandelt wird. Der Spieler selbst steht dabei im Spielfeld und der Ball wird im Mittelfeld von der Mannschaft dieser beiden Spieler geführt. Entscheidungen?",
+                       "antwort":  "Feldverweis\nIndirekter Freistoß auf der Seitenauslinie"
+                   },
+                   {
+                       "id":  "f91785abab04",
+                       "nr":  81,
+                       "frage":  "Direkter Freistoß für die Verteidiger knapp innerhalb des Strafraums: Der Ball wird von einem Verteidiger in Richtung Torhüter geschossen. Damit der Ball nicht ins Tor rollen kann, schlägt ihn der Torwart auf der Torlinie mit der Hand weg. Welche Entscheidung trifft der Schiedsrichter und welche Persönliche Strafe spricht er aus?",
+                       "antwort":  "Indirekter Freistoß auf der Torraumlinie"
+                   },
+                   {
+                       "id":  "9a11a27208bf",
+                       "nr":  82,
+                       "frage":  "Bei der Ausführung eines Eckstoßes tritt der ausführende Spieler so unglücklich in den Boden, dass der Ball nur etwa 30 Zentimeter weit rollt und den Teilkreis noch nicht verlassen hat. Er nimmt deshalb den Ball mit den Händen auf, um den Eckstoß noch einmal auszuführen. Wie reagiert der Schiedsrichter?",
+                       "antwort":  "Direkter Freistoß"
+                   },
+                   {
+                       "id":  "1881f7f4acf8",
+                       "nr":  83,
+                       "frage":  "EDcirkeskttoeßr Fnroecihst oeßin metawl aa u6s Mzueftüehr rveonr. dWemie reeigaegnieernt dTeorr Sfücrh dieied svreicrhteteidri?gende Mannschaft: Der Torhüter spielt den Ball zu einem Mitspieler, übersieht dabei aber den heranlaufenden Gegenspieler, der erst in den Strafraum gelaufen war, als der Ball im Spiel war. Der Torhüter läuft dem von ihm gespielten Ball nach und erreicht ihn kurz vor dem Angreifer. Mit einem Hechtsprung kommt er an den Ball und kann ihn wegfausten, sodass der Angreifer den Ball nicht in das leere Tor schießen kann. Welche Entscheidungen muss der Schiedsrichter treffen?",
+                       "antwort":  "Feldverweis\nIndirekter Freistoß am Ort der zweiten Ballberührung"
+                   },
+                   {
+                       "id":  "719757f3d51f",
+                       "nr":  84,
+                       "frage":  "Ein Angreifer steht etwa 8 Meter hinter einem Verteidiger deutlich im Abseits, greift aber zunächst nicht ein. Der verteidigende Spieler nimmt den Ball an und wartet auf den Abseitspfiff. Nun läuft der Angreifer zum Spielgeschehen hin, schnappt sich den Ball und schießt ihn ins Tor. Entscheidung?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "cb19958c0e96",
+                       "nr":  85,
+                       "frage":  "Bei der Ausführung eines direkten Freistoßes 8 Meter vor seinem eigenen Tor rutscht der Torwart aus, fällt auf den Ball und bringt diesen mit dem Knie ins Spiel. Der Ball rollt etwa fünf Meter nach vorne. Sofort läuft der Torwart dem Ball hinterher und schießt ihn, unmittelbar bevor ein ebenfalls regelgerecht hinzugelaufener Gegenspieler an den Ball gelangen kann, weit in die gegnerische Hälfte. Wie soll sich der Schiedsrichter verhalten?",
+                       "antwort":  "Wiederholung des direkten Freistoßes"
+                   },
+                   {
+                       "id":  "e9f4c8cadd3f",
+                       "nr":  86,
+                       "frage":  "Ein Spieler hält etwa 8 Meter vor dem Tor in zentraler Position mit seinem vom Körper unnatürlich abgespreizten Arm den Ball auf. Der Ball wäre jedoch über das Tor geflogen. Wie entscheidet der Schiedsrichter in puncto Spielstrafe und Persönlicher Strafe?",
+                       "antwort":  "Strafstoß"
+                   },
+                   {
+                       "id":  "e2399b6b27bd",
+                       "nr":  87,
+                       "frage":  "Um einen Schuss aufs Tor zu verhindern, hechtet ein Spieler in Torwartmanier nach dem Ball und lenkt ihn mit ausgestreckten Armen und mit seinen Fingerspitzen ins Toraus. Wie entscheidet der Schiedsrichter, wenn er Zweifel hat, ob der Ball aufs Tor gegangen wäre?",
+                       "antwort":  "Verwarnung\nStrafstoß"
+                   },
+                   {
+                       "id":  "a94848df2313",
+                       "nr":  88,
+                       "frage":  "Ein Stürmer nimmt den Ball aus der Luft und schießt ihn aus ca. 16 Metern eindeutig aufs Tor. Auf Höhe des Elfmeterpunkts steht ein Verteidiger, der den Ball mit unnatürlich abgespreizten Armen blockt und zur Ecke abwehrt. Hinter dem Verteidiger stehen aber noch mehrere weitere Verteidiger, die hätten eingreifen können. Da es sich um ein strafbares Handspiel handelt, verhängt der Schiedsrichter einen Strafstoß. Wie entscheidet er bezüglich Persönlicher Strafe?",
+                       "antwort":  "keine persönliche Strafe"
+                   },
+                   {
+                       "id":  "56f2ff1febfc",
+                       "nr":  89,
+                       "frage":  "In einem hochklassigen Meisterschaftsspiel entscheidet der Schiedsrichter nach einem Umreißen des Stürmers durch einen gegnerischen Verteidiger auf Strafstoß für die Gastmannschaft. Unmittelbar nach der Strafstoßentscheidung lässt der Schiedsrichter eine Auswechslung der Heimmannschaft zu. Noch bevor der Strafstoß ausgeführt wird, informiert ihn sein zweiter Assistent, dass im Zusammenhang mit diesem Strafstoß auch eine klare Torchance verhindert wurde und dies ohne die Möglichkeit, den Ball zu spielen. Daraufhin will der Schiedsrichter den schuldigen Spieler des Feldes verweisen, merkt jedoch jetzt, dass es genau der Spieler ist, der mit seiner Zustimmung ausgewechselt wurde. Wie verhält sich der Schiedsrichter und was ist für die Zukunft zu beachten?",
+                       "antwort":  "Feld- und Innenraumverweis\nDie Mannschaft muss reduziert weiterspielen. (Schiedsrichterfehler)"
+                   },
+                   {
+                       "id":  "5966dd5c2e51",
+                       "nr":  90,
+                       "frage":  "Ein Stürmer schießt aus etwa 12 Metern Entfernung aufs Tor und verliert dabei einen Schuh. Den von der Latte zurückspringenden Ball schießt derselbe Spieler ins Tor. Wie ist zu entscheiden?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "9c8925d43056",
+                       "nr":  91,
+                       "frage":  "Der Schütze führt einen Strafstoß indirekt aus, indem er den Ball ca. 2 Meter schräg nach vorne spielt. Ein hinzugelaufener Mitspieler schießt den Ball ins Tor. Dieser Spieler war jedoch deutlich zu früh in den Strafraum gelaufen. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Indirekter Freistoß, wo Spieler zu früh in den Strafraum gelaufen ist"
+                   },
+                   {
+                       "id":  "26d61dc1e99f",
+                       "nr":  92,
+                       "frage":  "Ein Verteidiger führt den Abstoß aus und spielt den Ball zu seinem Torwart, der innerhalb des Strafraums steht und den Ball mit dem Fuß annimmt. Dabei verspringt ihm der Ball so unglücklich, dass der heraneilende Stürmer den Ball nur noch ins leere Tor zu schießen bräuchte. Dies verhindert der Torwart mit einem Hechtsprung, bei dem er den Ball noch vor dem Stürmer mit der Hand ins Aus befördert. Wie ist zu entscheiden?",
+                       "antwort":  "Indirekter Freistoß, wo der Torwart den Ball in die Hand nimmt"
+                   },
+                   {
+                       "id":  "868e0c163538",
+                       "nr":  93,
+                       "frage":  "Kurz bevor der Mittelstürmer des Heimvereins in aussichtsreicher Position in den Strafraum eindringen kann, wird er vom Gästeverteidiger beim Kampf um den Ball durch ein Beinstellen ins Straucheln gebracht. Er kann noch zwei weitere Schritte laufen, bevor er dann durch das hochgezogene Bein eines Abwehrspielers etwa einen Meter innerhalb des Strafraums endgültig zu Fall gebracht wird. Welche Entscheidung trifft der Schiedsrichter?",
+                       "antwort":  "Strafstoß"
+                   },
+                   {
+                       "id":  "36e7ecc45865",
+                       "nr":  94,
+                       "frage":  "Ein Angreifer wird, knapp innerhalb des Strafraums stehend, von einem Verteidiger an seinem Trikot festgehalten. Um eine bessere Position zu erlangen, läuft er, da er mit dem Rücken zum Tor steht, aus dem Strafraum heraus und wird dabei immer noch am Trikot festgehalten. Nun kommt er deutlich vor dem Strafraum zu Fall. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Strafstoß"
+                   },
+                   {
+                       "id":  "d5e739dc8802",
+                       "nr":  95,
+                       "frage":  "Zu Beginn der zweiten Halbzeit befinden sich beide Teams wieder auf dem Spielfeld. Ohne den Schiedsrichter zu informieren, hat eine Mannschaft einen Spielerwechsel vorgenommen. Nach erfolgtem Anstoß gibt es in der 47. Minute eine Spielunterbrechung. Unmittelbar vor der Spielwiederaufnahme durch einen Freistoß erkennt der Schiedsrichter, dass sich ein neuer Spieler auf dem Feld befindet, der nun den Freistoß ausführen will. Wie entscheidet der Referee?",
+                       "antwort":  "Freistoß ausführen lassen Wechsel notieren und Meldung Spielbericht"
+                   },
+                   {
+                       "id":  "92b77af24c9c",
+                       "nr":  96,
+                       "frage":  "Der Torwart wehrt den scharf geschossenen Strafstoß mit einem Reflex zum Eckstoß ab. In diesem Moment sieht der Schiedsrichter, dass sich 10 Meter neben dem Tor ein Spieler der angreifenden Mannschaft – allerdings außerhalb des Spielfelds, hinter der Torlinie – befindet. Entscheidung?",
+                       "antwort":  "Eckstoß"
+                   },
+                   {
+                       "id":  "326b42450587",
+                       "nr":  97,
+                       "frage":  "Wegen eines Foulspiels entscheidet der Schiedsrichter in einem Verbandsligaspiel auf direkten Freistoß für die angreifende Mannschaft unmittelbar vor dem Strafraum. Er fordert die ausführende Mannschaft auf, mit der Ausführung bis zur Ballfreigabe zu warten. Während er noch die Mauer auf die regelgerechte Entfernung zurückweist, führt ein angreifender Spieler den Freistoß dennoch aus, schießt aber den Ball neben das Tor. Entscheidung des Schiedsrichters?",
+                       "antwort":  "Verwarnung\nWiederholung des direkten Freistoßes"
+                   },
+                   {
+                       "id":  "9c159a85e726",
+                       "nr":  98,
+                       "frage":  "Ein Spieler gerät bei einem Zweikampf außerhalb des Spielfelds hinter die Seitenlinie. Während das Spiel weiter läuft, nimmt er dort einen Ersatzball und wirft diesen heftig auf einen auf dem Spielfeld befindlichen Gegenspieler und verfehlt ihn knapp. Wie muss der Schiedsrichter nun entscheiden?",
+                       "antwort":  "Feldverweis\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "8d51379038f5",
+                       "nr":  99,
+                       "frage":  "Ein Schiedsrichter entscheidet auf Freistoß für die angreifende Mannschaft unmittelbar vor der Strafraumlinie. Nachdem der Abwehrspieler gegen diesen Freistoßpfiff protestiert, kommt der vermeintlich gefoulte Spieler zum Schiedsrichter und teilt ihm mit, dass kein Foulspiel gegen ihn vorgelegen habe. Entscheidung?",
+                       "antwort":  "Schiedsrichter-Ball"
+                   },
+                   {
+                       "id":  "f8e0865d7c03",
+                       "nr":  100,
+                       "frage":  "Ein Abwehrspieler von Team A geht aufgrund einer Verletzung in Höhe der Eckfahne in seiner eigenen Hälfte zur Seitenlinie, um sich behandeln zu lassen. Er steht noch mit einem Bein auf der Linie und mit einem Bein außerhalb des Spielfelds. Nun wird ein etwa 20 Meter vor dem Tor stehender Angreifer von Team B von seinem Mitspieler angespielt, der zu diesem Zeitpunkt nur noch diesen Abwehrspieler und den Torhüter vor sich hat. Das Anspiel schließt der Stürmer mit einer Torerzielung ab. Entscheidung?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "85faa07bbb24",
+                       "nr":  101,
+                       "frage":  "Bei einem Eckstoß für die Heimmannschaft verkürzt der Abwehrspieler schon vor der Ausführung den Abstand auf weniger als 9,15 Meter. Er wird bei der Ausführung angeschossen und der Ball prallt ins Seitenaus. Wie ist zu entscheiden?",
+                       "antwort":  "Verwarnung\nWiederholung des Eckstoßes"
+                   },
+                   {
+                       "id":  "bb03b443fe8f",
+                       "nr":  102,
+                       "frage":  "Ein verletzter Spieler wird in Höhe der Mittellinie von seinem Physiotherapeuten mit Eisspray behandelt. Er steht dabei mit einem Bein im Spielfeld und mit einem Bein außerhalb des Spielfelds. Als der Ball auf ihn zurollt und die Behandlung abgeschlossen ist, greift er in das Spiel ein, indem er den Ball spielt. Wie reagiert der Unparteiische?",
+                       "antwort":  "Verwarnung\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "fb6631e0a59e",
+                       "nr":  103,
+                       "frage":  "Da es nach Verlängerung noch unentschieden steht, kommt es im Pokalspiel zum Elfmeterschießen. Wer muss sich zu Beginn des Elfmeterschießens im Mittelkreis aufhalten?\na) die vorgesehenen Schützen jeder Mannschaft\nb) die beim Spielschluss spielberechtigten Spieler\nc) die spielberechtigten Spieler, inkl. der noch möglichen AWS beider Mannschaften",
+                       "antwort":  "Antwort b)"
+                   },
+                   {
+                       "id":  "e2328e9f9c2c",
+                       "nr":  104,
+                       "frage":  "Ein Ordner betritt an der Eckfahne das Spielfeld, um einen Gegenstand vom Rasen zu holen. Er behindert dabei einen Spieler, sodass dieser den Ball verliert. Daraufhin versetzt der Spieler dem Ordner einen Schlag gegen den Kopf. Beim Pfiff des Schiedsrichters befindet sich der Ball inzwischen nach einem weiten Abschlag des Torhüters auf dem Weg zum Mittelkreis. Der Schiedsrichter verweist den Spieler des Feldes und den Ordner aus dem Innenraum. Wie und wo wird das Spiel fortgesetzt?",
+                       "antwort":  "Schiedsrichter-Ball mit dem Torwart im Strafraum"
+                   },
+                   {
+                       "id":  "454285155834",
+                       "nr":  105,
+                       "frage":  "Nach einem rücksichtslosen Tritt entscheidet der Schiedsrichter auf Vorteil, da die Mannschaft in Ballbesitz bleibt und den aussichtsreichen Angriff bis zum Torabschluss fortsetzen kann. Wie entscheidet er bei der nächsten Spielunterbrechung in Bezug auf die Disziplinarmaßnahme?",
+                       "antwort":  "Verwarnung"
+                   },
+                   {
+                       "id":  "30e0b8b32721",
+                       "nr":  106,
+                       "frage":  "Im Strafraum prallt der Ball vom Fuß des Verteidigers zum eng am Körper angelegten Arm des Angreifers. Von diesem springt der Ball zum neben ihm stehenden Mitspieler, der ihn direkt mit dem Fuß ins Tor schießen kann. Entscheidung?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "b2edd37c3604",
+                       "nr":  107,
+                       "frage":  "Ein Angreifer verlässt das Spielfeld über die Torlinie, um sich einer Abseitsposition zu entziehen. Als der Ball vom Verteidiger im Strafraum gespielt wird, läuft der Angreifer auf das Feld und spielt den Ball mit dem Fuß. Entscheidung?",
+                       "antwort":  "Verwarnung\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "46bfe91a1bd1",
+                       "nr":  108,
+                       "frage":  "Ein Angreifer befindet sich knapp hinter der Mittellinie in einer Abseitsposition. Als der Ball von einem Mitspieler in seine Richtung gespielt wird, fängt ein Gegenspieler den Ball an der Mittellinie absichtlich mit der Hand ab. Entscheidung durch den Schiedsrichter?",
+                       "antwort":  "Direkter Freistoß"
+                   },
+                   {
+                       "id":  "733c0d2a85a3",
+                       "nr":  109,
+                       "frage":  "Auf der rechten Angriffsseite grätscht der Abwehrspieler mit hoher Intensität und offener Sohle gesundheitsgefährdend in seinen Gegner. Er trifft nicht den Ball, sondern den Gegner oberhalb des Knöchels. Der Schiedsrichter lässt Vorteil laufen, da es für ihn ein verwarnungswürdiges Foul war. Der Angreifer bleibt liegen und der Ball gelangt in den Strafraum. Der zuvor foulende Spieler läuft zum Ball und schießt diesen vom Strafraumeck nach vorne weg. Jetzt unterbricht der Schiedsrichter wegen der Verletzung des Angreifers das Spiel an der Mittellinie. Nach Rücksprache mit seinem Schiedsrichter-Assistenten, der das Vergehen eindeutig wahrgenommen hat, entscheidet er auf Feldverweis für den Abwehrspieler. Wie und wo ist das Spiel fortzusetzen?",
+                       "antwort":  "Indirekter Freistoß, wo ins Spiel eingegriffen wurde"
+                   },
+                   {
+                       "id":  "f88701929b58",
+                       "nr":  110,
+                       "frage":  "AEbinw Aenhgrsrepiifeelre rlä. uWfti em uitn dde wmo B isatl ld aams SFpuiße la flolertinz uinse Rtzicehnt?ung gegnerisches Tor und wird vom Torhüter vor dem Strafraum durch ein Beinstellen zu Fall gebracht. Der Schiri unterbricht das Spiel. Bevor er jedoch mit dem Aussprechen einer Persönlichen Strafe beginnen kann, wird der Freistoß vom Angreifer schnell ausgeführt. Ein Mitspieler kann den Ball ins Tor schießen. Entscheidung des Schiedsrichters?",
+                       "antwort":  "Verwarnung\nTor, Anstoß"
+                   },
+                   {
+                       "id":  "0b8065043687",
+                       "nr":  111,
+                       "frage":  "Strafstoß: Der Schiedsrichter gibt mit Pfiff den Ball frei. Als der Schütze losläuft, sieht der Schiedsrichter, dass ein Angreifer seinem neben ihm stehenden Gegner einen Schlag gegen den Kopf versetzt. Er stoppt die Ausführung. Wie ist die weitere Vorgangsweise?",
+                       "antwort":  "Feldverweis\nWiederholung des Strafstoßes"
+                   },
+                   {
+                       "id":  "f7bfa448b285",
+                       "nr":  112,
+                       "frage":  "Ein Ordner steht neben dem Tor der Heimmannschaft. Als der Ball klar in Richtung Tor rollt, läuft er auf das Spielfeld und will den Ball wegschießen. Der Ball rollt trotz leichtem Fußkontakt ins Tor. Entscheidung?",
+                       "antwort":  "Anstoß\nOrdner aus Innenraum, Meldung SB"
+                   },
+                   {
+                       "id":  "866acb683d65",
+                       "nr":  113,
+                       "frage":  "Vor der Ausführung eines Freistoßes in der Nähe der Eckfahne stehen drei Spieler des Gastvereins unmittelbar im Aufwärmbereich seitlich des Tores. Der Schiedsrichter hört deutlich eine Beleidigung, kann diese aber keinem der drei Spieler zuordnen. Er befragt daraufhin den Trainer dieser Mannschaft, der jedoch nichts mitbekommen haben will. Daraufhin schließt der Schiedsrichter den Trainer mit Roter Karte aus, da er den Täter nicht eruieren kann. Ist dies die korrekte Vorgehensweise?",
+                       "antwort":  "Nein"
+                   },
+                   {
+                       "id":  "5c67d083b72e",
+                       "nr":  114,
+                       "frage":  "Ein Spieler läuft vom Spielfeld und versetzt einem Ordner vor der Absperrung einen heftigen Schlag gegen die Brust, da er sich von diesem beleidigt fühlt. Der Schiedsrichter sieht den Vorfall und unterbricht das Spiel, als der Ball vom Gastverein nahe der Mittellinie gespielt wird. Er schließt den Spieler aus. Wo und wie setzt er das Spiel fort?",
+                       "antwort":  "Feldverweis\nIndirekter Freistoß, wo der Spieler das Spielfeld in unsportlicher Absicht verlassen hat"
+                   },
+                   {
+                       "id":  "2d541703b5b2",
+                       "nr":  115,
+                       "frage":  "Indirekter Freistoß am Teilkreis vor dem Strafraum. Der Angreifer schießt den Ball auf das Tor, ein auf der Torlinie stehender Verteidiger wehrt den Ball durch ein strafbares Handspiel zunächst ab. Der Ball prallt an den Pfosten und von dort doch noch ins Tor. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Anstoß"
+                   },
+                   {
+                       "id":  "f86169627a14",
+                       "nr":  116,
+                       "frage":  "Ein Spieler steht circa 10 Meter in der gegnerischen Hälfte im Abseits. Als der Ball in seine Richtung gespielt wird, läuft er aus der Abseitsposition zurück in die eigene Hälfte und spielt dort den Ball. Der Schiedsrichter-Assistent entscheidet sofort auf Abseits und der Schiedsrichter verhängt einen indirekten Freistoß. Wo wird das Spiel fortgesetzt?",
+                       "antwort":  "Indirekter Freistoß, wo Spieler Ball angenommen hat"
+                   },
+                   {
+                       "id":  "031328ded448",
+                       "nr":  117,
+                       "frage":  "Ein ausgewechselter Spieler der Heimmannschaft und ein verletzungsbedingt behandelter Mitspieler schlagen sich vor der eigenen Bank außerhalb des Spielfelds, während der Ball gerade vom Torwart der Heimmannschaft im eigenen Torraum in den Händen gehalten wird. Der Schiedsrichter unterbricht das Spiel. Wie muss er nun entscheiden und wo wird das Spiel fortgesetzt?",
+                       "antwort":  "2 Feldverweise\nIndirekter Freistoß auf der Seitenauslinie\nInnenraumverweis"
+                   },
+                   {
+                       "id":  "afc5d906cc25",
+                       "nr":  118,
+                       "frage":  "Ein Angreifer schießt den Ball in Richtung Tor und trifft den im Strafraum stehenden Schiedsrichter. Von diesem prallt der Ball ab und gelangt neben dem Tor über die Torlinie aus dem Spielfeld. Wie wird das Spiel fortgesetzt?",
+                       "antwort":  "Abstoß"
+                   },
+                   {
+                       "id":  "b42e4bf43979",
+                       "nr":  119,
+                       "frage":  "Ein Verteidiger stoppt den Ball mit dem Fuß am Strafraumeck innerhalb des Strafraumes und lässt ihn dann dort ganz bewusst für den Torwart liegen. Der Torwart kommt nun aus dem Tor gerannt und kann den Ball gerade noch so mit der Hand aufnehmen, bevor ein gegnerischer Stürmer ihn ins Tor hätte schießen können. Entscheidung?",
+                       "antwort":  "Indirekter Freistoß."
+                   },
+                   {
+                       "id":  "e0645bbb0947",
+                       "nr":  120,
+                       "frage":  "In einem Bundesliga-Spiel hat der Stürmer den Ball einschussbereit am Boden vor sich liegen. Nun läuft ein Abwehrspieler hinzu und spielt im letzten Moment den Ball zur Seite. Der gelangt so zu einem im Abseits stehenden Stürmer, der den Ball zum Torerfolg verwandelt. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Tor, Anstoß."
+                   },
+                   {
+                       "id":  "9204a710dc10",
+                       "nr":  121,
+                       "frage":  "Ein Verteidiger wirft bei einem Einwurf den Ball zurück zu seinem Torwart. Dieser ist davon überrascht und kann erst zwei Meter vor dem Tor mit der Hand den Ball gerade noch über die Querlatte seines Tores lenken. Wie lautet die richtige Entscheidung des Schiedsrichters, und wo wird das Spiel fortgesetzt?",
+                       "antwort":  "Indirekter Freistoß auf der Torraumlinie"
+                   },
+                   {
+                       "id":  "c7d75c5649bd",
+                       "nr":  122,
+                       "frage":  "Bei der Ausführung eines Strafstoßes täuscht der Schütze unsportlich. Gleichzeitig ist aber auch ein Verteidiger zu früh in den Strafraum gelaufen. Der Ball wird neben das Tor geschossen. Wie muss der Schiedsrichter entscheiden?",
+                       "antwort":  "Verwarnung für den Schützen\nIndirekter Freistoß für den Verteidiger am Elfmeterpunkt"
+                   },
+                   {
+                       "id":  "94665d77dd7a",
+                       "nr":  123,
+                       "frage":  "Bei einem Zweikampf auf Höhe des Torpfostens geraten ein Verteidiger und ein Stürmer über die Torlinie außerhalb des Spielfeldes. Dort tritt der Verteidiger dem Stürmer aus Verärgerung heftig in die Beine. Der Ball wird zu diesem Zeitpunkt außerhalb des Strafraumes von der verteidigenden Mannschaft gespielt. Welche Entscheidungen sind zu treffen?",
+                       "antwort":  "Feldverweis\nStrafstoß"
+                   },
+                   {
+                       "id":  "df518632d584",
+                       "nr":  124,
+                       "frage":  "Ein Stürmer dringt in den Strafraum ein und hat in zentraler Position eine eindeutige Torchance. Ein Verteidiger versucht, den Ball zu spielen, bringt aber durch ein Beinstellen den Angreifer zu Fall. Da der Ball zu einem weiteren Angreifer gelangt, entscheidet der Schiedsrichter auf Vorteil und die Mannschaft erzielt ein Tor. Wie entscheidet der Unparteiische?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "471e383653a9",
+                       "nr":  125,
+                       "frage":  "Die Torfrau hat den Ball sicher neben dem Torpfosten im Torraum circa zwei Meter im Spielfeld gefangen. Sie legt den Ball auf den Boden und spielt ihn einer Mitspielerin zu, die sich am anderen Torraumeck befindet. In der Annahme, dass sie einen Abstoß ausführen soll, stoppt sie den Ball mit der Hand und spielt dann den ruhenden Ball zu einer Mitspielerin außerhalb des Strafraumes. Wie entscheidet die Schiedsrichterin?",
+                       "antwort":  "Strafstoß"
+                   },
+                   {
+                       "id":  "dc119f5e460a",
+                       "nr":  126,
+                       "frage":  "Ein Angreifer läuft auf das leere Tor zu, als ein Auswechselspieler aus der Aufwärmzone seitlich hinter dem Tor auf das Feld läuft und versucht, den Ball wegzuschlagen. Er verfehlt jedoch den Ball und bringt stattdessen den Angreifer durch Beinstellen zu Fall. Wie muss der Schiedsrichter entscheiden?",
+                       "antwort":  "Feldverweis\nStrafstoß"
+                   },
+                   {
+                       "id":  "d11190cc8c74",
+                       "nr":  127,
+                       "frage":  "Aufgrund des sehr rutschigen Bodens kann der aus seinem Tor herauslaufende Torwart den Ball zwar innerhalb des Strafraums unter Kontrolle bringen, er rutscht nun aber über die Strafraumlinie und hält den Ball zwei Meter außerhalb des Strafraumes noch immer in seinen Händen. Ein Gegenspieler ist nicht in der Nähe. Entscheidung des Schiedsrichters?",
+                       "antwort":  "Direkter Freistoß"
+                   },
+                   {
+                       "id":  "33e218b61b11",
+                       "nr":  128,
+                       "frage":  "Bei einem Schiedsrichter-Ball im Strafraum der Heimmannschaft lässt der Schiedsrichter den Ball auf den Boden fallen. Der Torwart führt ihn anschließend mit dem Fuß innerhalb des Strafraumes weiter. Nach einigen Schritten wird der Torwart von einem Stürmer angegriffen und nimmt deshalb den Ball zum Abschlag mit den Händen auf. Aufgrund einer Unachtsamkeit misslingt der Abschlag und der Ball landet im eigenen Tor. Entscheidung?",
+                       "antwort":  "Eckstoß"
+                   },
+                   {
+                       "id":  "e6ae873e762c",
+                       "nr":  129,
+                       "frage":  "In einem Spiel der Regionalliga hat der Torwart den Ball auf Höhe des Elfmeterpunktes sicher gefangen. Bevor er ihn abschlägt, wirft er ihn kurz in die Luft, lässt ihn dann einmal auf seinem Fuß aufkommen und schießt ihn wieder in die Luft. Danach fängt er den Ball erneut und schlägt ihn ab. Dies alles geschieht im Zeitraum von ca. 5 Sekunden. Muss der Schiedsrichter eingreifen?",
+                       "antwort":  "Nein, korrekte Spielweise."
+                   },
+                   {
+                       "id":  "4c7dcbc8f643",
+                       "nr":  130,
+                       "frage":  "Bei einer Flanke in den Strafraum steht der zentrale Angreifer auf gleicher Höhe mit dem vorletzten Abwehrspieler. Allerdings befindet sich sein weit abgespreizter Arm deutlich näher der Torlinie als der vorletzte Abwehrspieler. Der Angreifer verwandelt die Flanke mit dem Kopf zum Torerfolg. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "74654b08faba",
+                       "nr":  131,
+                       "frage":  "Abstoß durch den Torwart. Der Ball trifft nach wenigen Metern innerhalb des Strafraums den unglücklich in die Schussbahn geratenen Verteidiger am Rücken. Den zurückspringenden Ball kann der Keeper nur noch mit der Hand über das Tor lenken. Entscheidung?",
+                       "antwort":  "Eckstoß"
+                   },
+                   {
+                       "id":  "89cf6130c525",
+                       "nr":  132,
+                       "frage":  "Nach einer Abseitsstellung gibt es einen indirekten Freistoß für den Verteidiger im eigenen Strafraum. Er spielt den Ball zu einem zehn Meter entfernten Mitspieler. Als er kurz darauf sieht, dass ein Angreifer sein Zuspiel vor dem Mitspieler erreichen kann, schießt er den Ball mit dem Fuß erneut weg. Auf diese Weise verhindert er, dass der Angreifer den Ball ins leere Tor schießen kann. Welche Entscheidungen muss der Schiedsrichter treffen?",
+                       "antwort":  "Feldverweis\nIndirekter Freistoß am Ort der zweiten Ballberührung"
+                   },
+                   {
+                       "id":  "d8f58039f999",
+                       "nr":  133,
+                       "frage":  "Der Torwart bewegt sich vor der Strafstoß-Ausführung auf der Torlinie hin und her. Der Ball wird vom Schützen daraufhin genau auf den bereits am Torpfosten stehenden Torwart geschossen, der den Ball mühelos halten kann. Welche Entscheidung trifft der Unparteiische?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "2d913644a9d9",
+                       "nr":  134,
+                       "frage":  "Der Verteidiger der Gastmannschaft verkürzt unmittelbar vor der Ausführung eines Einwurfs den vorgeschriebenen Abstand und hält den Ball nach dem korrekt ausgeführten Einwurf auf. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung\nIndirekter Freistoß wo verkürzt wurde"
+                   },
+                   {
+                       "id":  "03b5a2079741",
+                       "nr":  135,
+                       "frage":  "Ein Verteidiger führt einen Abstoß aus, indem er seinem Torwart den Ball innerhalb des Strafraums zuspielt. Der Torwart nimmt den Ball mit dem Fuß an, legt ihn sich dabei aber so weit vor, dass dieser von einem gegnerischen Stürmer erlaufen werden kann. Um zu verhindern, dass der Stürmer an den Ball kommt und ihn ins Tor schießen kann, nimmt der Torwart den Ball im letzten Moment mit der Hand auf und schlägt ihn ab. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Indirekter Freistoß, wo der Torwart den Ball in die Hand nimmt"
+                   },
+                   {
+                       "id":  "d56e528826fc",
+                       "nr":  136,
+                       "frage":  "In einem Qualifikationsspiel zweier Nationalteams läuft ein zuvor verletzter Spieler ohne Zustimmung des Schiedsrichters seitlich des Tores in den Strafraum. Zu diesem Zeitpunkt wurde der Ball durch das gegnerische Team im Mittelkreis mehrfach hin und her gespielt. Der Schiedsrichter erkennt das unerlaubte Betreten des Spielfeldes und unterbricht sofort. Handelt er richtig? Und wie lautet nun die Spielfortsetzung?",
+                       "antwort":  "Indirekter Freistoß wo Ball bei Unterbrechung war ja (natürlich ist der Spieler auch zu verwarnen, wonach aber nicht gefragt ist)"
+                   },
+                   {
+                       "id":  "114f9b59c394",
+                       "nr":  137,
+                       "frage":  "Während des laufenden Spiels steht der Schiedsrichter dem ballführenden Spieler im Weg. Dadurch kommt es zu einem Zusammenprall zwischen Referee und Spieler, ohne dass der Schiedsrichter den Ball berührte. Der Spieler verliert den Ball jedoch an einen Gegner. Entscheidung?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "8ac5a95c0ae9",
+                       "nr":  138,
+                       "frage":  "In der 90. Spielminute wehrt der Torwart einen Flankenball mit der Faust ab und prallt daraufhin im Anschluss mit seinem Verteidiger zusammen, der nun verletzt im Torraum liegenbleibt. Der Ball wurde zuletzt vom Torhüter gespielt und rollt jetzt Richtung Außenlinie, wo er von einem Stürmer der gegnerischen Mannschaft aufgenommen wird. Der Schiedsrichter unterbricht das Spiel wegen der Verletzung des Abwehrspielers. Wie ist es fortzusetzen?",
+                       "antwort":  "Schiedsrichter-Ball"
+                   },
+                   {
+                       "id":  "088783f135cb",
+                       "nr":  139,
+                       "frage":  "Ein Stürmer dringt in den gegnerischen Strafraum ein und befindet sich auf Höhe des Strafstoßpunktes einschussbereit vor dem gegnerischen Torwart. Nun wird er vom Verteidiger, welcher versucht, den Ball zu spielen, zu Fall gebracht. Bevor der Schiedsrichter pfeifen kann, läuft ein weiterer Stürmer hinzu und schießt den Ball ins Tor. Wie entscheidet der Unparteiische?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "01b1eca6937f",
+                       "nr":  140,
+                       "frage":  "In der 78. Spielminute eines Seniorenspiels wird der Spielertrainer eingewechselt. Bereits in der ersten Halbzeit war dieser wegen wiederholter lautstarker Proteste von der Ersatzbank aus verwarnt worden. Kurz nach seiner Einwechslung begeht der Spielertrainer ein taktisches Foulspiel zur Unterbindung eines aussichtsreichen Angriffs. Der Schiedsrichter unterbricht daraufhin das Spiel. Entscheidungen?",
+                       "antwort":  "Feldverweis mit G/R Karte\ndirekter Freistoß"
+                   },
+                   {
+                       "id":  "7f4f193c150e",
+                       "nr":  141,
+                       "frage":  "Direkter Freistoß für die Angreifer im Strafraum-Teilkreis. Nachdem sich zwei Verteidiger, angeleitet vom eigenen Torwart, im korrekten Abstand von 9,15 Meter zum Ball aufgestellt haben, gibt der Schiedsrichter mit Pfiff den Ball frei. Unmittelbar bevor der Schütze ausführt, läuft ein Angreifer näher als einen Meter zu den Verteidigern und stellt sich direkt zu ihnen. Der Ball wird direkt zum Torerfolg verwandelt. Entscheidungen?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "4dd27b85c1b9",
+                       "nr":  142,
+                       "frage":  "Nach einem taktischen Foulspiel an einem Angreifer in der Nachspielzeit der zweiten Halbzeit entscheidet der Schiedsrichter auf direkten Freistoß. Er möchte den Verteidiger verwarnen, hat aber noch nicht mit dem Prozedere der Verwarnung begonnen. Der Angreifer schnappt sich sofort den Ball und spielt ihn zu einem auf gleicher Höhe stehenden Mitspieler, der mit dem folgenden Torschuss das spielentscheidende 1:0 erzielt. Entscheidung?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "7135b89a4267",
+                       "nr":  143,
+                       "frage":  "Der Spielführer der Mannschaft A hat den Münzwurf vor Spielbeginn gewonnen und möchte nun den Anstoß ausführen. Ist dies möglich?",
+                       "antwort":  "Ja"
+                   },
+                   {
+                       "id":  "3684f4c7cde6",
+                       "nr":  144,
+                       "frage":  "Der neutrale Assistent zeigt mit der Fahne an, dass ein Verteidiger im eigenen Strafraum einen Stürmer brutal umgetreten hat. Der Schiedsrichter übersieht jedoch das Fahnenzeichen und beendet das Spiel mit dem Schlusspfiff. Noch auf dem Spielfeld teilt ihm sein Assistent den Vorfall mit. Was ist nun zu veranlassen?",
+                       "antwort":  "Feldverweis\nStrafstoß"
+                   },
+                   {
+                       "id":  "b26dbd5baf77",
+                       "nr":  145,
+                       "frage":  "Beim Spielstand von 0:0 entscheidet der Referee in der 89. Spielminute auf Strafstoß für die Gastmannschaft. Da es sich um einen fußballtypischen Zweikampf handelte, verzichtet der Referee auf eine Persönliche Strafe. Dennoch muss der gefoulte Spieler auf dem Spielfeld kurz behandelt werden. Er möchte nun den Strafstoß ausführen. Lässt der Schiri dies zu?",
+                       "antwort":  "Ja"
+                   },
+                   {
+                       "id":  "ffbcb3bab7d6",
+                       "nr":  146,
+                       "frage":  "Zwei Auswechselspieler der Heim- und Gastmannschaft werden außerhalb des Spielfelds zwischen ihren Coachingzonen gegeneinander tätlich. Der Referee erkennt dies und unterbricht das Spiel, als die Gastmannschaft am Mittelkreis mit dem Spielaufbau zugange war. Entscheidungen?",
+                       "antwort":  "Feldverweis für beide\nSchiedsrichter-Ball"
+                   },
+                   {
+                       "id":  "153bf3abb138",
+                       "nr":  147,
+                       "frage":  "Die Heimmannschaft führt zu Spielbeginn den Anstoß aus. Zu Beginn der zweiten Halbzeit stößt dieselbe Mannschaft nochmals an. Nach etwa einer Minute bemerkt der Schiedsrichter seinen Irrtum. Welche Entscheidung trifft er nun?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "ae6b6c10dcb3",
+                       "nr":  148,
+                       "frage":  "Beim Einlaufen der Mannschaften vor Spielbeginn stellt der Schiedsrichter fest, dass der Spielführer eine Kapitänsbinde trägt, die nicht einfarbig ist, sondern mehrere Farben enthält. Muss der Schiedsrichter handeln?",
+                       "antwort":  "Nein"
+                   },
+                   {
+                       "id":  "c2f9438a9525",
+                       "nr":  149,
+                       "frage":  "Bei einer Auswechslung stellt der Schiedsrichter-Assistent fest, dass der Spieler Schienbeinschoner trägt, die kaum größer sind als ein Zwei-Euro-Stück. Darauf angesprochen erwidert der Spieler, dass Schienbeinschoner, die größer sind, ihn stören und er diese hier für ausreichend hält. Wie verhält sich der Schiedsrichter-Assistent bzw. der Schiedsrichter?",
+                       "antwort":  "Spieler zum Spiel zulassen"
+                   },
+                   {
+                       "id":  "c96d218b9fbf",
+                       "nr":  150,
+                       "frage":  "Bei einem Eckstoß legt der Spieler den Ball einige Zentimeter außerhalb des Teilkreises auf den Boden. Der Ball überragt nur noch mit seiner Hülle die Linie, was der Schiedsrichter moniert. Handelt er richtig?",
+                       "antwort":  "Nein"
+                   },
+                   {
+                       "id":  "7e9cc164958a",
+                       "nr":  151,
+                       "frage":  "Beim Strafstoß legt sich der Spieler den Ball so hin, dass er nicht auf dem Elfmeterpunkt liegt, sondern nur mit seiner Hülle den Elfmeterpunkt wenige Zentimeter überragt. Ist das in Ordnung?",
+                       "antwort":  "Nein"
+                   },
+                   {
+                       "id":  "90cfcc7f36ef",
+                       "nr":  152,
+                       "frage":  "Bei einem Schuss aufs Tor, bei dem noch einige Spieler auf der Torraumlinie stehen und der Torhüter dahinter, blockt ein Spieler den Ball, indem er sich mit zuvor schon abgespreizten Armen dem Stürmer in den Weg stellt. Wie entscheidet der Schiedsrichter? Begründung?",
+                       "antwort":  "Strafstoß"
+                   },
+                   {
+                       "id":  "4405f9b65f3d",
+                       "nr":  153,
+                       "frage":  "Bei einem Schuss aufs Tor ist der Torhüter bereits geschlagen. Der auf der Torlinie stehende Verteidiger springt nun nach dem in den Torwinkel fliegenden Ball und lenkt ihn mit der Faust in Torwartmanier über die Latte. Wie entscheidet der Unparteiische?",
+                       "antwort":  "Feldverweis\nStrafstoß"
+                   },
+                   {
+                       "id":  "c196c7d49083",
+                       "nr":  154,
+                       "frage":  "Bei einem Schuss aufs Tor steht der Verteidiger bereits mit abgespreizten Armen vor dem Schützen, bevor dieser schießt. Er hält dabei den Ball auf, der sonst ins Tor gegangen wäre. Wie reagiert der Schiedsrichter?",
+                       "antwort":  "Verwarnung\nStrafstoß"
+                   },
+                   {
+                       "id":  "59548d364c9c",
+                       "nr":  155,
+                       "frage":  "Bei einer Strafstoßausführung laufen sowohl ein Stürmer als auch ein Verteidiger zu früh in den Strafraum. Der Ball wird am Tor vorbeigeschossen, ohne dass beide Einfluss auf das Spielgeschehen nahmen. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Abstoß"
+                   },
+                   {
+                       "id":  "5e628e68c2dc",
+                       "nr":  156,
+                       "frage":  "Bei einem Strafstoß läuft der Stürmer zu früh in den Strafraum. Der abgewehrte Ball des Torhüters kommt zu ihm, und er verwandelt ihn zum Torerfolg. Wie muss der Schiedsrichter entscheiden?",
+                       "antwort":  "Indirekter Freistoß, wo Spieler Ball angenommen hat"
+                   },
+                   {
+                       "id":  "7ed744b3c7eb",
+                       "nr":  157,
+                       "frage":  "Bei der Strafstoßausführung läuft ein Verteidiger zu früh in den Strafraum hinein. Der Strafstoß wird vom Torhüter nach vorne abgewehrt und dann von einem anderen Verteidiger, der nicht zu früh in den Strafraum hineingelaufen war, in Richtung Mittellinie geklärt. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "6e59dea10c02",
+                       "nr":  158,
+                       "frage":  "Kurz vor Spielbeginn erkennt der Schiedsrichter, dass der Torhüter nicht die übliche Torwartkleidung trägt, sondern aufgrund des Wetters einen Ganzkörperanzug. Lässt er dies zu?",
+                       "antwort":  "Ja"
+                   },
+                   {
+                       "id":  "f2e0c8380b67",
+                       "nr":  159,
+                       "frage":  "Ein Spieler verliert bei einem Zweikampf seinen Schuh; das Spiel geht weiter. Sein Torhüter fängt den Ball im eigenen Strafraum ab und leitet jetzt einen Gegenangriff ein. Bei diesem Gegenangriff wird der Spieler angespielt, allerdings hatte er bis dato noch keine Gelegenheit, den Schuh wieder anzuziehen. Er schlägt nun den Ball mit dem schuhlosen Fuß nach vorne, und seine Mannschaft erzielt im Anschluss daran ein Tor. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "fc9d04de3250",
+                       "nr":  160,
+                       "frage":  "Bei einem Angriff auf der linken Seite läuft ein Stürmer frei in Richtung Tor. Er ist kurz vor dem Strafraumeck, als er durch einen Stoß des Verteidigers zu Fall gebracht wird. Ein weiterer Verteidiger könnte nicht mehr eingreifen, allerdings legt sich der Stürmer den Ball nicht in Richtung Tor, sondern schräg seitlich Richtung Eckfahne vor. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung\ndirekter Freistoß"
+                   },
+                   {
+                       "id":  "a50daad6c7eb",
+                       "nr":  161,
+                       "frage":  "Bei der Ausführung eines Strafstoßes wartet der ausführende Spieler nicht den Pfiff des Schiedsrichters ab, sondern läuft an und schießt den Ball am Tor vorbei. Entscheidung?",
+                       "antwort":  "Wiederholung des Strafstoßes"
+                   },
+                   {
+                       "id":  "0e7d236c49bf",
+                       "nr":  162,
+                       "frage":  "Der Torhüter fängt den Ball und kontrolliert ihn. Dann lässt er den Ball auf den Boden fallen und legt ihn sich im Strafraum einige Meter vor. Als ein Stürmer angreift und den Ball ins leere Tor schießen könnte, wirft sich der Torhüter in Richtung des Balles und bringt diesen mit beiden Händen unter Kontrolle. Wie reagiert der Schiedsrichter?",
+                       "antwort":  "Indirekter Freistoß wo TW den Ball regelwidrig aufnimmt"
+                   },
+                   {
+                       "id":  "0eccd0de3dcf",
+                       "nr":  163,
+                       "frage":  "Schiedsrichter-Ball mit dem Verteidiger kurz vor dem eigenen Strafraum: Nachdem der Ball bei korrekter Ausführung den Boden berührt hat, nimmt ihn der Verteidiger an und spielt ihn nach einigen Metern seinem Torhüter zu. Dieser ist jedoch völlig überrascht, verpasst den Ball und der Ball geht ins eigene Tor. Welche Entscheidung muss der Schiedsrichter treffen?",
+                       "antwort":  "Eckstoß"
+                   },
+                   {
+                       "id":  "367954b06bb4",
+                       "nr":  164,
+                       "frage":  "Nach einem Freistoß-Pfiff rund 20 Meter vor dem eigenen Tor laufen mehrere Verteidiger, darunter auch der Spielführer, auf den Schiedsrichter zu und wollen die Entscheidung diskutieren. Der Schiedsrichter weist sie mit einem Handzeichen zurück und spricht daraufhin nur mit dem Spielführer. Handelt er richtig?",
+                       "antwort":  "Ja."
+                   },
+                   {
+                       "id":  "5b8de705f8c2",
+                       "nr":  165,
+                       "frage":  "Der Schiedsrichter sieht, dass ein Spieler während des laufenden Spiels das Spielfeld verlässt und einen Platzordner außerhalb des Spielfeldes anspuckt. Welche Entscheidung trifft er?",
+                       "antwort":  "Feldverweis\nIndirekter Freistoß auf der Seitenlinie wo der Spieler das Spielfeld verlassen hat."
+                   },
+                   {
+                       "id":  "2870fcb8d46c",
+                       "nr":  166,
+                       "frage":  "Bei einem Eckstoß schießt der Schütze den Ball an den Pfosten. Von dort gelangt der Ball zurück zum ausführenden Spieler, der sich inzwischen im Strafraum der gegnerischen Mannschaft befindet und den Ball annimmt. Der Assistent hebt die Fahne und der Referee unterbricht das Spiel mit einem Pfiff. Gleichzeitig hält er den Arm in die Höhe. Der Eckstoßschütze vermutet deshalb, dass der Schiri auf Abseits entschieden habe. Er reklamiert lautstark, dass die Abseitsregel beim Eckstoß aufgehoben und der Schiri ein Idiot sei. Wie reagiert dieser?",
+                       "antwort":  "Feldverweis\nIndirekter Freistoß am Ort der zweiten Ballberührung"
+                   },
+                   {
+                       "id":  "46dbe05a608a",
+                       "nr":  167,
+                       "frage":  "dNiaecshe re?iner Strafstoß-Entscheidung gegen den Heimverein nähern sich mehrere Spieler und auch der Spielführer dem Schiedsrichter. Dieser weist die Spieler mit einer Handbewegung zurück. Bis auf den Spielführer und den Spieler mit der Nummer 5 entfernen sich die Spieler. Der Spieler mit der Nummer 5 des Heimvereins dagegen redet weiter auf den Unparteiischen ein. Entscheidung?",
+                       "antwort":  "Verwarnung"
+                   },
+                   {
+                       "id":  "23e579f750ca",
+                       "nr":  168,
+                       "frage":  "Der Trainer genehmigt sich gerade einen Schluck aus der Trinkflasche, als einer seiner Spieler ein Foul im Mittelfeld begeht. Mit dem Foulpfiff des Schiedsrichters nicht einverstanden, wirft der Trainer die Flasche aufs Spielfeld. Wie muss der Schiedsrichter reagieren?",
+                       "antwort":  "Direkter Freistoß Innenraumverweis Trainer"
+                   },
+                   {
+                       "id":  "e1b86a86ee46",
+                       "nr":  169,
+                       "frage":  "In der Nachspielzeit der 2. Halbzeit erhält die in Rückstand liegende Heimmannschaft einen Eckstoß zugesprochen. Der Torhüter der Heimmannschaft begibt sich in den gegnerischen Strafraum, wo bereits 20 Spieler stehen. Einzig der Gästestürmer mit der Nummer 9 verbleibt kurz vor der Mittellinie in der eigenen Hälfte. Nach Ausführung des Eckstoßes schlägt der bereits verwarnte Torwart des Heimvereins den Ball mit den Fäusten ins gegnerische Tor. Der Schiedsrichter unterbricht das Spiel mit einem Pfiff. Sofort schnappt sich ein Verteidiger den Ball, setzt ihn ruhig am Ort des Vergehens auf und spielt ihn zu der allein stehenden Nummer 9 der Gäste. Wie reagiert der Schiedsrichter?",
+                       "antwort":  "Gelb/Rot\nSpielfortsetzung zulassen"
+                   },
+                   {
+                       "id":  "1a61e7ce1de4",
+                       "nr":  170,
+                       "frage":  "SImc hAiendsscrhicluhstes ra?n ein Foul im Mittelfeld kommt der Torhüter des Gastvereins, der auch gleichzeitig Kapitän seiner Mannschaft ist, aus dem Tor gelaufen, um mit dem Schiedsrichter über die Freistoßentscheidung zu diskutieren. Als Ansprechpartner wurde dem Schiedsrichter zu Spielbeginn der Feldspieler mit der Nummer 8 des Gastvereins genannt. Wie reagiert der Schiedsrichter?",
+                       "antwort":  "Verwarnung"
+                   },
+                   {
+                       "id":  "a8716718e3ce",
+                       "nr":  171,
+                       "frage":  "Ein Angreifer läuft bei einem aussichtsreichen Angriff mit hohem Tempo auf das gegnerische Tor zu, als ein Verteidiger dem Angreifer einen Tritt gegen das Schienbein versetzt. Trotz dieses rücksichtslosen Fouls kann der Angreifer weiterlaufen und der Schiedsrichter auf Vorteil entscheiden. Den folgenden Schuss hält der Torwart und leitet einen Konter ein. Wie muss der Schiedsrichter reagieren, wenn der zuvor rücksichtslos agierende und bereits verwarnte Verteidiger den Ball vom Torhüter zugespielt bekommt?",
+                       "antwort":  "Gelb/Rot\nIndirekter Freistoß, wo Spieler Ball angenommen hat"
+                   },
+                   {
+                       "id":  "a9741028cb8c",
+                       "nr":  172,
+                       "frage":  "Ein Ordner betritt an der Mittellinie das Spielfeld, um einen Gegenstand zu entfernen. Er behindert das Spiel nicht, dennoch wird er von einem verärgerten Spieler der Gastmannschaft heftig weggestoßen. Als der Schiedsrichter das Spiel unterbricht, befindet sich der Ball im Strafraum der Gastmannschaft. Der Referee schließt den Spieler aus und verweist den Ordner des Spielfeldes. Wie und wo wird das Spiel fortgesetzt?",
+                       "antwort":  "Schiedsrichter-Ball"
+                   },
+                   {
+                       "id":  "91c12760914b",
+                       "nr":  173,
+                       "frage":  "Die Heimmannschaft kombiniert sich in den Strafraum der Gäste hinein. Ein zweiter Spielball liegt derweil im Strafraum. Für den Schiedsrichter bedeutet er allerdings keinen störenden Einfluss, und so lässt er das Spiel weiterlaufen. Nun nimmt einer der Verteidiger diesen Ball und schießt ihn auf den Spielball. Er trifft diesen und verhindert damit, dass der Stürmer etwa zwölf Meter vor dem Tor zu einer aussichtsreichen Angriffssituation kommt. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung\nStrafstoß"
+                   },
+                   {
+                       "id":  "f2431367c1cc",
+                       "nr":  174,
+                       "frage":  "Bei einem Strafstoß schießt der Schütze den Ball an den Pfosten. Von dort prallt der Ball erneut vor die Füße des Schützen. Bevor der Schütze den Ball annehmen und unbedrängt ins Tor schießen kann, ist ein Verteidiger, der sich zum Zeitpunkt der Strafstoß-Ausführung korrekt außerhalb des Strafraumes befand, zurückgeeilt und bringt den Stürmer durch Beinstellen im Kampf um den Ball zu Fall. Wie muss der Schiri entscheiden?",
+                       "antwort":  "Strafstoß"
+                   },
+                   {
+                       "id":  "0ceed8005a12",
+                       "nr":  175,
+                       "frage":  "In einem Pokal-Spiel auf Landesebene sind während der 2. Halbzeit einige bengalische Feuer hinter dem Gäste-Tor gezündet worden. Der Schiedsrichter hat diesbezüglich auch eine Lautsprecherdurchsage veranlasst. Nach der erfolgten Verlängerung geht es nun ins Elfmeterschießen. Soll das Schiedsrichter- Team das Tor, auf das geschossen wird, auslosen oder bestimmen? Bitte mit Begründung.",
+                       "antwort":  "Bestimmen"
+                   },
+                   {
+                       "id":  "a3e73a45cf9c",
+                       "nr":  176,
+                       "frage":  "Nach der Strafstoßausführung kommt es zu einer Wiederholung. Vor dem Pfiff zur Freigabe der Ausführung macht der Schütze den Schiedsrichter darauf aufmerksam, dass er bei der wiederholten Ausführung zugunsten eines Mitspielers verzichten werde. Der Schiedsrichter lässt den neuen Schützen zu. Handelt er richtig?",
+                       "antwort":  "Ja."
+                   },
+                   {
+                       "id":  "41758736b10c",
+                       "nr":  177,
+                       "frage":  "In einem Spiel der Frauen-Bundesliga schießt die Spielerin einen Strafstoß über das gegnerische Tor. Die Torfrau hat sich vor der Ausführung auch mit ihrem zweiten Fuß circa zehn Zentimeter von der Linie nach vorne entfernt. Die Schiedsrichter-Assistentin signalisiert dies, und die Schiedsrichterin lässt den Strafstoß wiederholen. Handelt sie richtig?",
+                       "antwort":  "Nein."
+                   },
+                   {
+                       "id":  "ac12c29b3553",
+                       "nr":  178,
+                       "frage":  "Bei einem Freistoß für die angreifende Mannschaft, 20 Meter vor dem Tor, stellt der Schiedsrichter die Mauer von drei Spielern auf den vorgeschriebenen Abstand. Kurz vor der Ausführung läuft ein Stürmer hinzu und stellt sich direkt neben die Mauer. Der Schiedsrichter hatte den Freistoß schon mit Pfiff freigegeben, der Schütze führt aus und schießt den Ball ins Tor. Wie muss der Schiedsrichter entscheiden?",
+                       "antwort":  "Indirekter Freistoß wo Mauer stand"
+                   },
+                   {
+                       "id":  "5a80bdd33ab3",
+                       "nr":  179,
+                       "frage":  "In der Nachspielzeit läuft ein Angreifer der Gastmannschaft allein aufs gegnerische Tor zu. In Erwartung des bevorstehenden Treffers läuft ein Mitspieler des Angreifers bereits voller Vorfreude ein paar Meter aufs Spielfeld. Unmittelbar darauf erzielt der Angreifer tatsächlich ein Tor. Wie muss der Schiedsrichter entscheiden?",
+                       "antwort":  "Verwarnung\nTor, Anstoß"
+                   },
+                   {
+                       "id":  "709eb98eb8ef",
+                       "nr":  180,
+                       "frage":  "Bei einem Abstoß lupft der Torwart den Ball nach oben und ein Mitspieler spielt ihn dann per Brust zurück, damit der Torhüter den Ball mit den Händen aufnehmen kann. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung für den Torhüter\nIndirekter Freistoß auf der Torraumlinie"
+                   },
+                   {
+                       "id":  "c8701eff5e3d",
+                       "nr":  181,
+                       "frage":  "Der Schiri sieht, wie ein Spieler während des laufenden Spiels das Spielfeld über die Seitenlinie verlässt und auf der Aschenbahn einen Platzordner schlägt. Wie entscheidet er?",
+                       "antwort":  "Feldverweis\nIndirekter Freistoß auf der Seitenauslinie"
+                   },
+                   {
+                       "id":  "9a7858d7b17d",
+                       "nr":  182,
+                       "frage":  "Ein Spieler steht zum Zeitpunkt des Abspiels im Abseits. Als der Ball gespielt ist, läuft der Angreifer ein paar Meter zurück in die eigene Hälfte und nimmt den Ball dort an. Wie entscheidet der Schiedsrichter und wo muss das Spiel fortgesetzt werden?",
+                       "antwort":  "Indirekter Freistoß, wo ins Spiel eingegriffen wurde"
+                   },
+                   {
+                       "id":  "acfe7bb70125",
+                       "nr":  183,
+                       "frage":  "Dem Torhüter misslingt die Ausführung eines Freistoßes im eigenen Strafraum völlig. Um zu verhindern, dass der gegnerische Stürmer in Ballbesitz gelangt und so eine klare und eindeutige Torchance erhält, spielt der Torhüter den Ball ein zweites Mal. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Feldverweis\nIndirekter Freistoß am Ort der zweiten Ballberührung"
+                   },
+                   {
+                       "id":  "51489cde1466",
+                       "nr":  184,
+                       "frage":  "Ein Spieler läuft allein auf das gegnerische Tor zu und wird von einem Abwehrspieler am Trikot festgehalten, wodurch eine klare Torchance verhindert wird. Da der Stürmer sich aber losreißen kann, entscheidet der Schiedsrichter auf Vorteil, und der Ball wird vom Stürmer ins Tor geschossen. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung\nTor, Anstoß"
+                   },
+                   {
+                       "id":  "4698528fef16",
+                       "nr":  185,
+                       "frage":  "Ein Angreifer hat den Torhüter ausgespielt und schießt den Ball aufs leere Tor. Jetzt läuft ein Platzordner seitlich des Tores auf das Spielfeld und will den Ball kurz vor Überschreiten der Torlinie wegschießen. Er berührt ihn zwar noch, kann aber nicht verhindern, dass der Ball trotzdem ins Tor geht. Wie entscheidet der Referee?",
+                       "antwort":  "Tor, Anstoß Verweis Ordner aus dem Innenraum"
+                   },
+                   {
+                       "id":  "277d71bd6b1c",
+                       "nr":  186,
+                       "frage":  "Unmittelbar vor der Strafstoßausführung will eine Mannschaft ausgerechnet den Spieler auswechseln, der zur Ausführung des Strafstoßes bereitsteht. Der Schiedsrichter stimmt der Auswechslung zu, und der auszuwechselnde Spieler geht zur Mittellinie. Muss der Schiedsrichter hier eingreifen?",
+                       "antwort":  "Ja."
+                   },
+                   {
+                       "id":  "7bf8afaa6e03",
+                       "nr":  187,
+                       "frage":  "Der Ball ist im Seitenaus. Ein Auswechselspieler wirft beim Stand von 1:1 in der 89. Minute aus der Coachingzone heraus einen zweiten Ball auf das Spielfeld, um so die schnelle Spielfortsetzung zu verhindern. Der Schiedsrichter verweist daraufhin den Auswechselspieler mit „Rot“ aus dem Innenraum. Handelt er richtig?",
+                       "antwort":  "Verwarnung\nNein."
+                   },
+                   {
+                       "id":  "f551d0f8213b",
+                       "nr":  188,
+                       "frage":  "Der Torwart hat den Ball sicher gefangen und wirft diesen, weil das Spielfeld klein ist, weit nach vorne. Der aufgerückte gegnerische Torwart an der Mittellinie kann den Ball nicht mehr erreichen. So landet der Ball mit Unterstützung des Windes – im gegnerischen Tor. Entscheidung?",
+                       "antwort":  "Abstoß"
+                   },
+                   {
+                       "id":  "42ea4b733c3e",
+                       "nr":  189,
+                       "frage":  "Der Verteidiger spielt den Ball zu seinem am Elfmeterpunkt stehenden Torwart zurück. Dieser will die Situation klären, indem er den Ball wegschlägt. Dabei produziert er allerdings aufgrund des holprigen Rasens eine „Kerze“. Den wieder herunterkommenden Ball fängt er dann sicher und schießt ihn anschließend mit einem Abschlag weit in die gegnerische Hälfte. Wie entscheidet der Unparteiische?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "0043910877a9",
+                       "nr":  190,
+                       "frage":  "In einem Pokalspiel erhält der Spieler der Heimmannschaft in der 59. Minute wegen eines Fußvergehens eine Verwarnung. Im Elfmeterschießen tritt er nun an und täuscht den Torwart in unsportlicher Weise. Der Schiedsrichter erkennt den Treffer nicht an und verwarnt den Spieler, zeigt ihm allerdings nicht „Gelb/Rot“. Handelt er richtig?",
+                       "antwort":  "Ja."
+                   },
+                   {
+                       "id":  "a8784cf6e77f",
+                       "nr":  191,
+                       "frage":  "Ein vom Torwart ausgeführter Abstoß misslingt. Um zu verhindern, dass nun der gegnerische Stürmer in Ballbesitz gelangt und so frei vor dem Tor stehend schießen kann, spielt der Torhüter den Ball ein zweites Mal. Der Schiedsrichter entscheidet auf indirekten Freistoß und verwarnt den Torwart, da sich noch ein Abwehrspieler auf der Torlinie befand. Handelt er richtig in Bezug auf die Persönliche Strafe?",
+                       "antwort":  "Feldverweis\nNein."
+                   },
+                   {
+                       "id":  "7b0ea00a2bac",
+                       "nr":  192,
+                       "frage":  "In einem Kreispokalspiel wird der Spieler mit der Nr. 5 der Gastmannschaft in der 72. Minute wegen eines Haltevergehens verwarnt. In der Verlängerung verzögert er auf unsportliche Weise die Spielfortsetzung. Der Schiedsrichter gibt ihm erneut „Gelb“, stellt ihn aber nicht mit „Gelb/Rot“ vom Feld, da man sich in der Verlängerung befindet. Handelt er richtig?",
+                       "antwort":  "Gelb/Rot\nNein."
+                   },
+                   {
+                       "id":  "d677a7dd7e06",
+                       "nr":  193,
+                       "frage":  "Ein Spieler meldet sich während des laufenden Spiels wegen einer Behandlung beim Schiedsrichter ab. Auf dem Weg vom Spielfeld in Richtung Seitenlinie passiert ihn ein Gegenspieler, der den Ball führt. Jetzt läuft er zum Ball und spielt diesen erneut. Wie verhält sich der Unparteiische?",
+                       "antwort":  "Verwarnung\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "74c46ec156cd",
+                       "nr":  194,
+                       "frage":  "Der Torhüter weigert sich, bei einer Strafstoßausführung ins Tor zu gehen. Der Schiedsrichter verwarnt ihn deshalb. Als er sich der wiederholten Aufforderung, ins Tor zu gehen, erneut widersetzt, stellt ihn der Schiedsrichter mit „Gelb/Rot“ vom Platz. Handelt er richtig?",
+                       "antwort":  "Nein. SF informieren. Karenzzeit geben. Spielabbruch."
+                   },
+                   {
+                       "id":  "6a0a7166889f",
+                       "nr":  195,
+                       "frage":  "In der Nachspielzeit läuft der letzte Angriff. Der neutrale Schiedsrichter-Assistent signalisiert Abseits. Der Schiedsrichter übersieht dies aber und beendet kurz darauf, nachdem die Mannschaft das 2 : 1 erzielt hat, das Spiel. Erst unmittelbar nach dem Schlusspfiff wird er von seinem Assistenten auf die strafbare Abseitsstellung aufmerksam gemacht. Entscheidung?",
+                       "antwort":  "Kein Tor. Spielende."
+                   },
+                   {
+                       "id":  "f44a697fcea1",
+                       "nr":  196,
+                       "frage":  "Bei einem Strafstoß läuft ein Angreifer vor dem Schuss zu früh in den Strafraum. Der Ball prallt vom Pfosten ins Feld zurück und rollt parallel zur Torlinie Richtung Eckfahne. Dort nimmt ihn kurz vor Verlassen des Strafraums der zu früh in den Strafraum gelaufene Stürmer an und spielt ihn zu einem seiner Mitspieler. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "24caeb114d77",
+                       "nr":  197,
+                       "frage":  "Im Strafraum nimmt ein Angreifer einen hohen Flankenball mit dem Fuß an und schießt ihn aufs Tor. Auf der Torlinie wehrt ein Verteidiger den Ball mit den Händen, die beide weit über dem Kopf sind, in Torwartmanier ab und verhindert so ein sicheres Tor. Der Schiedsrichter entscheidet auf Strafstoß und „Rot“. Jetzt weist ihn sein neutraler Schiedsrichter-Assistent darauf hin, dass zuvor dem Stürmer bei der Ballannahme der Ball gegen den eng anliegenden Arm geprallt ist. Wie lautet die Entscheidung?",
+                       "antwort":  "Strafstoß Feldverweis wird zurück genommen."
+                   },
+                   {
+                       "id":  "57934ec1eb4a",
+                       "nr":  198,
+                       "frage":  "Einwurf für die Heimmannschaft. Der einwerfende Spieler wirft den Ball entlang der Seitenlinie, ohne dass dieser dabei ins Spielfeld gelangt. Gleichzeitig hat der Spieler aber deutlich beim Einwurf seinen Fuß gehoben. Entscheidung des Schiris?",
+                       "antwort":  "Einwurf Gast"
+                   },
+                   {
+                       "id":  "6e54bd4d200f",
+                       "nr":  199,
+                       "frage":  "Ein verletzter Spieler läuft nach einer Behandlung ohne Zustimmung des Schiedsrichters zurück auf das Spielfeld. Ohne dass er unmittelbar eingreift, erzielt seine Mannschaft kurz darauf ein Tor. Wie entscheidet der Referee?",
+                       "antwort":  "Verwarnung\nTor, Anstoß"
+                   },
+                   {
+                       "id":  "6c5052ea194c",
+                       "nr":  200,
+                       "frage":  "Der Trainer der Gastmannschaft wird in der 40. Minute mittels Roter Karte aus dem Innenraum verwiesen und verlässt diesen auch. In der Halbzeitpause sieht der Schiedsrichter, dass der Trainer in die Kabine des Teams geht. Muss er dies verhindern?",
+                       "antwort":  "Nein."
+                   },
+                   {
+                       "id":  "383366830e47",
+                       "nr":  201,
+                       "frage":  "Der Abwehrspieler verkürzt beim Eckstoß den 9,15-Meter-Abstand. Als der Eckstoß ausgeführt wird, erreicht der Abwehrspieler deshalb den Ball und schießt diesen ins Seitenaus. Wie entscheidet der Schiri?",
+                       "antwort":  "Verwarnung\nWiederholung des Eckstoßes"
+                   },
+                   {
+                       "id":  "f3d358af76ad",
+                       "nr":  202,
+                       "frage":  "Der Ball wird bei einem Einwurf von einem gegnerischen Spieler, der zuvor den Abstand auf weniger als zwei Meter verkürzt hat, aufgehalten. Wie muss der Unparteiische darauf reagieren?",
+                       "antwort":  "Verwarnung\nIndirekter Freistoß wo verkürzt wurde"
+                   },
+                   {
+                       "id":  "9672ec4c03ac",
+                       "nr":  203,
+                       "frage":  "Zwecks Behandlung begibt sich ein Abwehrspieler direkt neben der Eckfahne zur Außenlinie. Während diese erfolgt, steht er mit einem Bein im Spielfeld, mit dem anderen Bein außerhalb. Nun bekommt, circa 20 Meter vor dem Tor, ein Stürmer des Gegners den Ball von seinem Mitspieler zugespielt. Er hat nur noch den Torwart des verletzten Abwehrspielers unmittelbar vor sich. Entscheidung?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "39b07c947ee0",
+                       "nr":  204,
+                       "frage":  "Ein Stürmer wird im Bereich der Mittellinie von einem Physiotherapeuten behandelt. Dabei steht er mit einem Bein im Spielfeld, mit dem anderen außerhalb. Als der Ball in seine Nähe kommt, läuft er zum Ball und spielt diesen einem Mitspieler zu. Muss der Schiedsrichter eingreifen?",
+                       "antwort":  "Verwarnung\nDirekter Freistoß"
+                   },
+                   {
+                       "id":  "3a3ecd01e55f",
+                       "nr":  205,
+                       "frage":  "Nachdem der Spieler mit der Nr. 9 der Gastmannschaft im gegnerischen Strafraum durch ein Beinstellen zu Fall gebracht wurde, hat der Schiedsrichter auf Strafstoß entschieden. Der Spieler mit der Nr. 9 wurde auf dem Spielfeld behandelt und möchte im Anschluss an die Behandlung den Strafstoß selbst ausführen. Der Schiedsrichter verweigert ihm dies mit dem Hinweis, dass er aufgrund der Behandlung den Platz verlassen muss. Handelt er richtig?",
+                       "antwort":  "Nein, Spieler darf den Strafstoß ausführen."
+                   },
+                   {
+                       "id":  "9b9c8679e0e8",
+                       "nr":  206,
+                       "frage":  "Einen schwach geschossenen Strafstoß wehrt der Torhüter korrekt nach vorne zu einem Mitspieler des Schützen ab, der den Ball zum Torerfolg verwandeln kann. Weil dieser Spieler aber vor der Ausführung deutlich zu früh in den Strafraum eingedrungen war, erkennt der Schiri den Treffer nicht an. Wie und wo ist das Spiel fortzusetzen?",
+                       "antwort":  "indirekter Freistoß, wo Ball gespielt"
+                   },
+                   {
+                       "id":  "62156f141a19",
+                       "nr":  207,
+                       "frage":  "Ein Spieler wechselt während des laufenden Spiels auf eigene Veranlassung seine Schuhe auf dem Spielfeld. Der Schiedsrichter greift nicht ein. Handelt er richtig und wenn ja, welche Verpflichtung hat der Spieler?",
+                       "antwort":  "Ja, Spieler muss die Schuhe bei der nächsten Spielunterbrechung unaufgefordert vorzeigen."
+                   },
+                   {
+                       "id":  "fc7e20f95bb6",
+                       "nr":  208,
+                       "frage":  "Der Torhüter steht im Torraum neben seinem Torpfosten und will sich den zuvor verlorenen Schienbeinschoner wieder in die Stutzen schieben. Als ein Ball auf das Tor fliegt, streckt der Torhüter den Schienbeinschoner Richtung Ball, um diesen zu erreichen, und lenkt damit den Ball, der ansonsten ins Tor gegangen wäre, ins Toraus. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Feldverweis\nStrafstoß"
+                   },
+                   {
+                       "id":  "2deb36ec6e48",
+                       "nr":  209,
+                       "frage":  "Ein im Torraum im Abseits stehender Spieler lässt den Ball passieren, indem er die Beine öffnet, um so seinem weiter hinten stehenden Mitspieler, der nicht im Abseits steht, den Torschuss zu ermöglichen. Dadurch beeinträchtigt er einen Abwehrspieler, der zu spät kommt und den Ball ins eigene Tor lenkt. Der Torhüter wurde zu keiner Zeit behindert, weder in der Sicht noch durch die Aktion des im Abseits stehenden Spielers. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "indirekter Freistoß, wo Abseits"
+                   },
+                   {
+                       "id":  "ad95dff417d9",
+                       "nr":  210,
+                       "frage":  "Vor der Ausführung eines Freistoßes an der Mittellinie, nahe der Seitenlinie, stehen drei Auswechselspieler des Gastvereins in der Coachingzone zum Einwechseln bereit. Der Schiedsrichter hört aus diesem Bereich deutlich eine Beleidigung in seine Richtung, jedoch kann er diese nicht einem der drei Spieler zweifelsfrei zuordnen. Er fragt den danebenstehenden Trainer, der jedoch die Aussage verweigert. Der Schiedsrichter schließt darauf den Trainer mittels Roter Karte aus. Handelt er richtig?",
+                       "antwort":  "Ja, da sich die Spieler in der Coachingzone befinden."
+                   },
+                   {
+                       "id":  "547a5332c1a0",
+                       "nr":  211,
+                       "frage":  "Ein Auswechselspieler des Heimvereins versetzt einem gegnerischen Spieler, der nach einer Behandlung auf seinen Wiedereintritt wartet, einen heftigen Tritt. Der Schiedsrichter unterbricht das Spiel. Welche Strafen muss er nun aussprechen?",
+                       "antwort":  "Feldverweis\ndirekter Freistoß auf der Seitenlinie"
+                   },
+                   {
+                       "id":  "f42ccfc597b7",
+                       "nr":  212,
+                       "frage":  "Ein Angreifer verlässt das Spielfeld über die Torlinie, um sich der Abseitsposition zu entziehen. Als der Ball von einem Verteidiger unter kontrollierten Bedingungen zu einem Mitspieler gespielt wird, läuft der Angreifer wieder auf das Spielfeld und spielt den Ball mit dem Fuß. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung\ndirekter Freistoß, wo Ball gespielt"
+                   },
+                   {
+                       "id":  "59ec69aecf27",
+                       "nr":  213,
+                       "frage":  "Vor der Ausführung eines Strafstoßes ist ein Angreifer im Rücken des Schiedsrichters vor den Ball gelaufen (also näher als 11 Meter zur Torlinie), allerdings befindet er sich noch außerhalb des Strafraums. Der Torhüter wehrt den Ball seitlich ab und dieser gelangt zu dem Spieler, der nun direkt aufs Tor schießt. Der Schiedsrichter-Assistent hat den Vorgang gesehen und hebt die Fahne. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "indirekter Freistoß, wo Abseits"
+                   },
+                   {
+                       "id":  "fc3c2222a453",
+                       "nr":  214,
+                       "frage":  "Freistoß für die verteidigende Mannschaft im eigenen Strafraum. Der Torhüter trifft den Ball nicht richtig, dennoch bewegt sich dieser circa fünf Meter nach vorne. Als der Keeper sieht, dass ein Angreifer in seine Richtung läuft und den Ball erreichen und ins leere Tor schießen könnte, schießt der Torhüter den Ball mit dem Fuß weg. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Feldverweis\nindirekter Freistoß, wo Ball gespielt"
+                   },
+                   {
+                       "id":  "40a7e012fb94",
+                       "nr":  215,
+                       "frage":  "Ein Angreifer läuft mit dem Ball allein in Richtung gegnerisches Tor und hat nur noch den Torhüter vor sich. Ein Verteidiger hält diesen Angreifer etwa zehn Meter außerhalb des Strafraums am Trikot fest. Es gelingt dem Stürmer sich loszureißen, der Schiedsrichter entscheidet auf Vorteil. Nachdem der Angreifer sein Dribbling ca. 15 Meter lang fortgesetzt hat, schießt er den Ball neben das Tor. Wie ist nun zu entscheiden?",
+                       "antwort":  "Verwarnung\nAbstoß"
+                   },
+                   {
+                       "id":  "25b2f67972e3",
+                       "nr":  216,
+                       "frage":  "Freistoß für die Angreifer am Strafraum-Teilkreis. Nach dem Stellen der Mauer mit drei Verteidigern gibt der Schiedsrichter den Ball mit Pfiff frei. Unmittelbar bevor der Schütze den Ball trifft, läuft ein Angreifer näher als einen Meter zu den Verteidigern in der Mauer. Der Ball wird über das Tor geschossen. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "indirekter Freistoß, wo Abstand zur Mauer verkürzt"
+                   },
+                   {
+                       "id":  "791644ca5865",
+                       "nr":  217,
+                       "frage":  "Ein Angreifer spielt den Ball flach zu einem 20 Meter entfernten Mitspieler, der aber im Abseits steht. Etwa fünf Meter vor diesem steht ein Verteidiger, der den Ball unbedrängt stoppen will. Dies misslingt ihm jedoch, und der Ball springt vom Fuß des Verteidigers zum Abseits stehenden Angreifer. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "6dee11e7c111",
+                       "nr":  218,
+                       "frage":  "Der Schiedsrichter hat wegen eines rücksichtslosen Fouls das Spiel im Mittelfeld unterbrochen und will den schuldigen Spieler verwarnen. Dieser hat sich aber bei der Aktion so schwer verletzt, dass er auf einer Trage vom Spielfeld gebracht werden muss. Wie muss sich der Schiedsrichter jetzt verhalten?",
+                       "antwort":  "Verwarnung\ndirekter Freistoß Die Verwarnung ist über den Spielführer auszusprechen."
+                   },
+                   {
+                       "id":  "21f8f2370dba",
+                       "nr":  219,
+                       "frage":  "Der Spielertrainer wird in der 35. Minute als Teamoffizieller wegen Kritik verwarnt. Nach seiner Einwechslung in der Halbzeit bringt er in der 60. Minute einen Gegner durch einen rücksichtslosen Tritt zu Fall. Wie entscheidet der Schiedsrichter bezüglich der Disziplinarmaßnahme?",
+                       "antwort":  "Gelb/Rot"
+                   },
+                   {
+                       "id":  "01f8ecc47e1c",
+                       "nr":  220,
+                       "frage":  "Freistoß für die Verteidiger im Torraum. Der Torhüter trifft den Ball nur leicht, dennoch bewegt er sich ca. 1 Meter. Als der Keeper sieht, dass ein Angreifer in seine Richtung läuft, schießt er den Ball mit dem Fuß weg und verhindert so, dass der Angreifer den Ball ins leere Tor schießen kann. Entscheidungen?",
+                       "antwort":  "Feldverweis\nindirekter Freistoß, wo Ball gespielt"
+                   },
+                   {
+                       "id":  "d397221f5e48",
+                       "nr":  221,
+                       "frage":  "Ein Angreifer des Gastvereins schießt vom Strafraum-Teilkreis den Ball Richtung leeres Tor. Ein Teamoffizieller des Heimvereins betritt neben dem Tor das Spielfeld und will den Ball wegschießen. Er berührt jedoch den Ball nur, und dieser rollt trotzdem ins Tor. Welche Entscheidungen sind zu treffen?",
+                       "antwort":  "Ausschluss mittels roter Karte\nTor, Anstoß"
+                   },
+                   {
+                       "id":  "b9799ac76a5e",
+                       "nr":  222,
+                       "frage":  "Ein Angreifer läuft mit dem Ball am Fuß Richtung gegnerisches Tor und will den Ball über den Verteidiger heben. Dieser führt seinen Arm absichtlich nach oben in die Flugbahn des Balles und schlägt den Ball etwa auf Höhe des Elfmeterpunktes mit der Hand über dem Kopf weg, wodurch eine offensichtliche Torchance verhindert wird. Entscheidungen?",
+                       "antwort":  "Feldverweis\nStrafstoß"
+                   },
+                   {
+                       "id":  "51dbd36203b2",
+                       "nr":  223,
+                       "frage":  "Pokalspiel: Ein Spieler, der während des Spiels wegen Kritik verwarnt worden ist, tritt beim Elfmeterschießen an, stoppt unmittelbar vor dem Schuss (\"unzulässiges Täuschen\") und erzielt in weiterer Folge einen Treffer. Wie ist zu entscheiden?",
+                       "antwort":  "Verwarnung\nkein Tor, nächster Schütze"
+                   },
+                   {
+                       "id":  "aa5b31fa411e",
+                       "nr":  224,
+                       "frage":  "Ein Verteidiger rutscht im Strafraum aus, wobei er sich mit dem linken Arm senkrecht am Boden abstützt. Dabei springt ihm der vom Angreifer Richtung Tor geschossene Ball an diesen Unterarm, wodurch ein Tor verhindert wird. Entscheidung?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "f5a9ff205e4b",
+                       "nr":  225,
+                       "frage":  "Ein Angreifer steht im gegnerischen Strafraum und schlägt den Ball mit der Hand etwa auf Kopfhöhe Richtung Tor. Der Ball fliegt jedoch neben dem Tor über die Torlinie. Welche Persönliche Strafe muss der Unparteiische aussprechen, bevor er das Spiel mit direktem Freistoß fortsetzen lässt?",
+                       "antwort":  "Verwarnung\ndirekter Freistoß"
+                   },
+                   {
+                       "id":  "f16a8639bba5",
+                       "nr":  226,
+                       "frage":  "Der Torhüter hat im Torraum den Ball gefangen und wirft diesen einem außerhalb des Spielfeldes neben dem Tor stehenden Gegenspieler heftig an den Körper. Der Schiri unterbricht und schließt den Torhüter aus. Wie wird das Spiel fortgesetzt?",
+                       "antwort":  "Strafstoß"
+                   },
+                   {
+                       "id":  "4d67cc5bcb34",
+                       "nr":  227,
+                       "frage":  "Einwurf: Ein Verteidiger wirft den Ball korrekt Richtung eigenen Strafraum. Der Torhüter kann den Ball gerade noch vor der Torlinie mit den Händen über die Torlatte wegschlagen und so ein Tor verhindern. Wie muss der Referee entscheiden?",
+                       "antwort":  "indirekter Freistoß, gemäß Torraumregelung"
+                   },
+                   {
+                       "id":  "17bd82bfeaa0",
+                       "nr":  228,
+                       "frage":  "Strafstoß: Der Schütze spielt den Ball kurz nach rechts vorne ab. Ein Mitspieler des Schützen war zu früh in den Strafraum-Teilkreis eingedrungen und kann den Ball ins Tor schießen. Entscheidung?",
+                       "antwort":  "indirekter Freistoß, wo Spieler in Strafraum gelaufen"
+                   },
+                   {
+                       "id":  "fce11b69b4c0",
+                       "nr":  229,
+                       "frage":  "Ein Verteidiger ist über einen Mitspieler verärgert. Er wirft im Strafraum-Teilkreis stehend einen Erdklumpen nach diesem und trifft ihn im Bereich des Elfmeterpunktes. Der Unparteiische sieht dies, unterbricht das Spiel und schließt den Spieler aus. Wie wird das Spiel fortgesetzt?",
+                       "antwort":  "Strafstoß"
+                   },
+                   {
+                       "id":  "09e1817ad53f",
+                       "nr":  230,
+                       "frage":  "Ein Angreifer läuft mit dem Ball allein in Richtung gegnerisches Tor. Der mitlaufende Verteidiger drückt sich mit der Schulter gegen den Angreifer und bringt ihn dann im Strafraum bei diesem Zweikampf um den Ball durch Beinstellen zu Fall. Entscheidung?",
+                       "antwort":  "Verwarnung\nStrafstoß"
+                   },
+                   {
+                       "id":  "9c07d56be602",
+                       "nr":  231,
+                       "frage":  "Vor einem Kreisligaspiel bittet der Heimverein den Schiedsrichter, umstrittene Entscheidungen mit Begründung per Lautsprecher-Durchsage auf dem Sportplatz bekannt zu geben, um so dem \"Public Announcement\" (öffentliche Bekanntgabe) Rechnung zu tragen. Soll der Schiedsrichter diesem Wunsch entsprechen?",
+                       "antwort":  "Nein, \"Public Announcement\" nur, wo VAR im Einsatz."
+                   },
+                   {
+                       "id":  "572f9486cb05",
+                       "nr":  232,
+                       "frage":  "Darf ein Team, außer wenn dieser ausgewechselt wird, den Ansprechpartner für den Kapitänsdialog tauschen?",
+                       "antwort":  "Ja, jederzeit möglich."
+                   },
+                   {
+                       "id":  "8c70597a8555",
+                       "nr":  233,
+                       "frage":  "Ein Akteur der Heimmannschaft spielt einen Pass, der von einem Spieler der Gastmannschaft abgefälscht wird. Nachdem danach der Ball versehentlich vom Schiedsrichter aufgehalten wird, gelangt er in den Ballbesitz der Gastmannschaft. Wie und wo ist das Spiel fortzusetzen?",
+                       "antwort":  "SR-Ball mit Spieler Heim, wo Ball bei Unterbrechung"
+                   },
+                   {
+                       "id":  "d60ff72eef34",
+                       "nr":  234,
+                       "frage":  "Der Torhüter hat einen Flankenball abgefangen und wirft den Ball aus dem Strafraum heraus zu einem Mitspieler an der Seitenauslinie. Noch bevor dieser an den Ball kommen kann, erkennt der Schiedsrichter zwei verletzte Spieler im Strafraum und unterbricht das Spiel. Wie und wo wird das Spiel fortgesetzt?",
+                       "antwort":  "SR-Ball, wo Ball bei Unterbrechung"
+                   },
+                   {
+                       "id":  "08aebb40284b",
+                       "nr":  235,
+                       "frage":  "Ein Auswechselspieler, der sich neben dem eigenen Tor warmmacht, hält einen Ball, der ansonsten ins Toraus gerollt wäre, etwa einen halben Meter im Spielfeld innerhalb des Strafraums mit dem Fuß auf, da er sich irrtümlicherweise ins Spielfeld bewegt hat. Der Schiedsrichter unterbricht daraufhin das Spiel. Wie hat er zu entscheiden?",
+                       "antwort":  "indirekter Freistoß, wo Ball gespielt"
+                   },
+                   {
+                       "id":  "4b9b7afe7607",
+                       "nr":  236,
+                       "frage":  "Der Trainer der Gastmannschaft steht innerhalb seiner Coachingzone. Als der Ball aus dem laufenden Spiel auf ihn zurollt und kein weiterer Spieler diesen erreichen kann, geht der Trainer dem Ball entgegen und hält diesen ohne unsportliche Absicht noch auf der Linie mit dem Fuß auf. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "indirekter Freistoß, wo Ball gespielt"
+                   },
+                   {
+                       "id":  "4bf15f3fae96",
+                       "nr":  237,
+                       "frage":  "Ein verletzter Spieler, der außerhalb des Spielfeldes behandelt wurde, läuft unangemeldet auf das Feld und spielt den Ball, der sonst zu einem Spieler der gegnerischen Mannschaft gekommen wäre, der wiederum einen verheißungsvollen Angriff hätte einleiten können. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung, Gelb/Rot\ndirekter Freistoß"
+                   },
+                   {
+                       "id":  "3daae9a4a330",
+                       "nr":  238,
+                       "frage":  "Der Torhüter fängt den Ball. Während er diesen in den Händen hält, befindet sich ein Mitspieler in der gegnerischen Hälfte in einer Abseitsposition. Als der Mitspieler ein paar Meter zurückgekommen ist und nicht mehr im Abseits steht, wirft der Torwart diesem Spieler den Ball zu. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "2a9dcdfae943",
+                       "nr":  239,
+                       "frage":  "Da der Torhüter den Ball sieben Sekunden kontrolliert in den Händen gehalten hat und erst dann abschlägt, unterbricht der Schiedsrichter das Spiel. Handelt er in dieser Situation korrekt?",
+                       "antwort":  "Nein"
+                   },
+                   {
+                       "id":  "4836b2436c3c",
+                       "nr":  240,
+                       "frage":  "Was versteht man regeltechnisch unter der Ballkontrolle durch den Torhüter? Nenne drei Möglichkeiten.",
+                       "antwort":  "1. Der Torhüter fixiert den Ball zwischen den Händen.\n2. Der Ball ruht auf seiner Hand.\n3. Der Torhüter fixiert den Ball zwischen seiner Hand und einer Oberfläche (Boden, eigener Körper).\n4. Der Torhüter berührt ihn mit einem Teil der Hand oder des Arms."
+                   },
+                   {
+                       "id":  "0b8e76b31e92",
+                       "nr":  241,
+                       "frage":  "Nachdem der Torhüter die zulässige Zeit mit dem Ball in der Hand überschritten hat, gibt der Schiedsrichter einen indirekten Freistoß. Handelt er richtig? Wie und wo wird das Spiel fortgesetzt?",
+                       "antwort":  "Eckstoß vor der Ecke, die dem Vergehen am nächsten liegt Nein."
+                   },
+                   {
+                       "id":  "2514f932d9a4",
+                       "nr":  242,
+                       "frage":  "Bei der Strafstoß-Ausführung rutscht der Schütze mit dem Standbein weg und schießt sich selbst an. Dennoch fliegt der Ball ins Tor. Wie entscheidet der Referee?",
+                       "antwort":  "Wiederholung Strafstoß"
+                   },
+                   {
+                       "id":  "d64878703178",
+                       "nr":  243,
+                       "frage":  "Ein Torhüter, der den Ball sicher gefangen hat, wirft sich mit dem Ball in den Händen auf den Boden, begräbt den Ball unter sich und verweilt mehrere Sekunden. Ab wann beginnt die Zeitspanne von acht Sekunden?",
+                       "antwort":  "Zeit läuft ab Kontrolle des Balls durch den TW"
+                   },
+                   {
+                       "id":  "c84f64534bdd",
+                       "nr":  244,
+                       "frage":  "Wie läuft der Vorgang des Runterzählens bei kontrolliertem Ballbesitz durch den Torhüter ab?",
+                       "antwort":  "1. Stilles Runterzählen von 3 Sekunden\n2. Runterzählen von weiteren 5 Sekunden mit der erhobenen Hand\n3. Pfiff\n4. Eckstoß für das gegnerische Team"
+                   },
+                   {
+                       "id":  "6ddc258a3454",
+                       "nr":  245,
+                       "frage":  "Eine Flanke aus dem Halbfeld wird in den Strafraum geschlagen. Noch bevor der Ball überhaupt in den Strafraum gelangt, wird dort der Mittelstürmer mit beiden Armen von einem Verteidiger zu Boden gerissen. Der Mittelstürmer stand allerdings beim Abspiel in einer Abseitsposition. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung\nStrafstoß"
+                   },
+                   {
+                       "id":  "e1ed861088ae",
+                       "nr":  246,
+                       "frage":  "Bei der Strafstoßausführung rutscht der ausführende Schütze aus und schießt sich den Ball selbst an sein Standbein. Von dort prallt der Ball Richtung Tor und wird vom Torhüter gehalten, der sich aber vor der Ausführung deutlich zu früh mit beiden Füßen von der Linie nach vorne bewegt hat. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Wiederholung Strafstoß"
+                   },
+                   {
+                       "id":  "65630e09ed0c",
+                       "nr":  247,
+                       "frage":  "In der 2. Halbzeit hält der Torhüter, ohne bedrängt zu sein, den Ball zum wiederholten Mal länger als 8 Sekunden in den Händen. Der Schiedsrichter entscheidet auf Eckstoß und verwarnt beim zweiten Mal den Torhüter. Ist die Gelbe Karte gerechtfertigt? Bitte begründen!",
+                       "antwort":  "Nein, erst beim dritten Verstoß wird eine Verwarnung ausgesprochen"
+                   },
+                   {
+                       "id":  "b86db876ea60",
+                       "nr":  248,
+                       "frage":  "In der 1. Halbzeit wird sowohl in der 35. Minute als auch unmittelbar vor der Halbzeitpause der Torhüter wegen zu langem Halten des Balles mit einer Ecke für den Gegner bestraft. Daraufhin wird der Torhüter in der Halbzeit von seinem Trainer ausgewechselt. In der 2. Halbzeit hat der neu eingewechselte Torhüter den Ball jedoch kurz vor Schluss länger als 8 Sekunden in der Hand, ohne dass er bedrängt wird. Wird nun zusätzlich zum Eckstoß eine Verwarnung durch den Schiedsrichter ausgesprochen?",
+                       "antwort":  "Nein, da individuelle Bestrafung."
+                   },
+                   {
+                       "id":  "33fcbb540782",
+                       "nr":  249,
+                       "frage":  "In einem Landesligaspiel entscheidet der Schiedsrichter auf Strafstoß. Der neutrale Schiedsrichter-Assistent rückt jedoch nicht auf den Schnittpunkt Strafraumlinie/Torlinie ein, sondern bleibt auf Höhe des Elfmeterpunktes stehen, da er dies bei einem Zweitligaspiel so gesehen hat. Handelt der Schiedsrichter-Assistent richtig?",
+                       "antwort":  "Nein, so nur bei Spielen mit VAR und GLT."
+                   },
+                   {
+                       "id":  "f4c54928f109",
+                       "nr":  250,
+                       "frage":  "Als ein Stürmer im gegnerischen Strafraum bei einem Zweikampf zu Fall kommt, entscheidet der Unparteiische auf Weiterspielen. Nun beleidigt der Ersatz-Keeper des angreifenden Teams von der Auswechselbank den Schiedsrichter. Aus diesem Grund unterbricht dieser das Spiel. Welche Entscheidungen muss er treffen?",
+                       "antwort":  "Feldverweis\nindirekter Freistoß, auf der Seitenauslinie"
+                   },
+                   {
+                       "id":  "a1c8b11cd09d",
+                       "nr":  251,
+                       "frage":  "Als es im Strafraum zu einem leichten Oberkörperkontakt zwischen Verteidiger und Angreifer kommt, entscheidet der Schiedsrichter auf Strafstoß. Nun geht der Angreifer zum Schiedsrichter und sagt ihm, dass es aus seiner Wahrnehmung heraus kein Foul an ihm gewesen sei. Wie sollte der Referee reagieren?",
+                       "antwort":  "SR-Ball, wo Ball bei Unterbrechung"
+                   },
+                   {
+                       "id":  "acf14fba125f",
+                       "nr":  252,
+                       "frage":  "Ein Torschuss von der Strafraumgrenze wird auf Höhe des Elfmeterpunktes von einem Verteidiger mit dem Fuß abgewehrt. Dabei prallt der Ball zu einem Angreifer, der im Moment des Torschusses in einer Abseitsposition gestanden hatte. Entscheidung?",
+                       "antwort":  "indirekter Freistoß, wo Abseits"
+                   },
+                   {
+                       "id":  "25070c32f3f9",
+                       "nr":  253,
+                       "frage":  "Während die Heimmannschaft fünf Minuten vor Spielende knapp in Führung liegt, ist aus der Ferne bereits deutlich das Donnern eines Gewitters zu hören. Während die Gäste fordern, das Spiel mit Rücksicht auf die Gesundheit der Spieler zu unterbrechen, argumentiert die Heimmannschaft, dass man das Spiel noch zu Ende bringen sollte, bevor das Gewitter da ist. Welcher Argumentation sollte der Unparteiische folgen?",
+                       "antwort":  "Spielunterbrechung"
+                   },
+                   {
+                       "id":  "bee8851c297b",
+                       "nr":  254,
+                       "frage":  "Während ein Spieler des Gegners verletzt im Mittelkreis liegt, spielt ein Team den Ball in der eigenen Abwehrreihe. Sollte der Unparteiische darauf warten, dass die Verteidiger den Ball aus Rücksicht auf den verletzten Spieler ins Seitenaus spielen, um eine Behandlung zuzulassen? Oder sollte er das Spiel besser von sich aus unterbrechen, um es nach einer Behandlung dann mit einem Schiedsrichter-Ball fortzusetzen?",
+                       "antwort":  "SR-Ball, wo Ball bei Unterbrechung Unterbrechung durch den SR"
+                   },
+                   {
+                       "id":  "9708fa947316",
+                       "nr":  255,
+                       "frage":  "Als ein Angreifer in der gegnerischen Hälfte mit dem Ball am Fuß dribbelt, wird er von einem Verteidiger kurz festgehalten. Weil er sich jedoch losreißen und den vielversprechenden Angriff fortführen kann, entscheidet der Schiedsrichter nach diesem taktischen Foulspiel auf Vorteil. Während der Angreifer sein Dribbling fortsetzt, holt ihn der Verteidiger erneut ein. Knapp innerhalb des Strafraums bringt ihn dieser Verteidiger nun durch ein ballorientiertes Fußvergehen zu Fall und verhindert auf diese Weise eine klare Torchance des Gegners. Entscheidungen des Referees?",
+                       "antwort":  "Verwarnung\nStrafstoß"
+                   },
+                   {
+                       "id":  "6ea89ac7eec6",
+                       "nr":  256,
+                       "frage":  "EInn etsincehmei dKurnegiselnig adsepsi eRl emfeörcehetse? ein Spieler aufgrund frostiger Temperaturen mit einer Zipfelmütze auflaufen. Von dieser Mütze geht weder eine Gefahr für andere Spieler aus, noch verschafft sich der Spieler dadurch einen Vorteil. Der Schiri verbietet dem Spieler das Tragen der Mütze, obwohl beide Torhüter wiederum ein Cap tragen. Handelt der Schiedsrichter korrekt?",
+                       "antwort":  "Ja, Kopfbedeckungen sind grundsätzlich nur Torhütern erlaubt."
+                   },
+                   {
+                       "id":  "9b56f409b36f",
+                       "nr":  257,
+                       "frage":  "Muss ein Schiedsrichter zur Ausführung eines Schiedsrichter-Balls pfeifen?",
+                       "antwort":  "Ja, nach einer\n1. Auswechslung\n2. Behandlung\n3. Persönlichen Strafe oder\n4. Abstandsregulierung"
+                   },
+                   {
+                       "id":  "d744ed15e259",
+                       "nr":  258,
+                       "frage":  "Fünf Minuten vor der geplanten Anstoßzeit pfeift der Unparteiische die Teams aus der Kabine. Während die Heimmannschaft sofort rauskommt, lassen die Gäste zunächst auf sich warten. Als der Schiedsrichter drei Minuten später nochmal an der Gäste-Kabine klopft, entgegnet der Trainer ihm, dass man noch zwei Minuten brauche, aber gleich da sei. Wie sollte der Unparteiische reagieren?",
+                       "antwort":  "Warten bis zur Anstoßzeit, bei Verzögerung des geplanten Anstoßes Meldung Spielbericht"
+                   },
+                   {
+                       "id":  "0df04dda3c68",
+                       "nr":  259,
+                       "frage":  "Ein Torwart hält den Ball länger als acht Sekunden kontrolliert in den Händen, ohne angegriffen zu werden. Der Schiedsrichter hatte vergessen, die letzten fünf Sekunden der erlaubten Ballkontrolle anzuzeigen. Darauf bekommt er nun einen Hinweis seines neutralen Assistenten. Wie kann er jetzt noch reagieren?",
+                       "antwort":  "Eckstoß"
+                   },
+                   {
+                       "id":  "19ca31a9dda3",
+                       "nr":  260,
+                       "frage":  "Aus Verärgerung darüber, dass der Schiedsrichter ein vermeintliches Vergehen nicht geahndet hat und weiterspielen lässt, kickt der Trainer ein Begrenzungshütchen, das an der Coachingzone steht, mehrere Meter weit ins Spielfeld und ins unmittelbare Spielgeschehen hinein. Daraufhin unterbricht der Schiedsrichter das Spiel. Wie entscheidet er jetzt?",
+                       "antwort":  "Ausschluss mittels roter Karte (Trainer)\ndirekter Freistoß"
+                   },
+                   {
+                       "id":  "9a6202a2b271",
+                       "nr":  261,
+                       "frage":  "Ein Trainer ist verärgert über die Strafstoßentscheidung des Schiedsrichters, nimmt eine Wasserflasche und wirft diese aus Verärgerung heftig gegen die Bande. Wie reagiert der Schiedsrichter?",
+                       "antwort":  "Verwarnung\nStrafstoß"
+                   },
+                   {
+                       "id":  "1f9d53e7063b",
+                       "nr":  262,
+                       "frage":  "Bei der Strafstoß-Ausführung bewegt sich der Torhüter mit beiden Füßen zu früh von der Linie. Er steht zum Zeitpunkt des Schusses circa eineinhalb Meter vor der Linie. Der Schütze schießt den Ball gegen den Torpfosten, von wo er ins Aus geht. Entscheidung des Schiedsrichters?",
+                       "antwort":  "Abstoß"
+                   },
+                   {
+                       "id":  "dcbcb55fb975",
+                       "nr":  263,
+                       "frage":  "Der Torhüter bewegt sich beim Strafstoß vor der Ausführung mehrere Meter nach vorne und springt dabei auf und ab. Dadurch irritiert er den Schützen deutlich, sodass dieser den Ball am Tor vorbeischießt. Wie entscheidet der Unparteiische?",
+                       "antwort":  "Ermahnung TW\nWiederholung Strafstoß"
+                   },
+                   {
+                       "id":  "f318a3be6679",
+                       "nr":  264,
+                       "frage":  "Ein allein auf das Tor zulaufender Angreifer hat in zentraler Position etwa 12 Meter vor dem Tor den Ball bereits am Torhüter vorbeigelegt. Dieser wiederum versucht, den Ball mit einem Hechtsprung noch zu erreichen, trifft mit seinen Händen allerdings nur den Angreifer am Fuß. Entscheidungen des Schiedsrichters?",
+                       "antwort":  "Verwarnung\nStrafstoß"
+                   },
+                   {
+                       "id":  "20c848e2064a",
+                       "nr":  265,
+                       "frage":  "Mit hohem Tempo läuft ein Stürmer allein mit dem Ball auf das Tor zu. Er wird vom Verteidiger etwa 2 Meter innerhalb des Strafraums in zentraler Position durch ein kurzes Halten am Trikot derart behindert, dass er nicht mehr zum Torabschluss kommt. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Feldverweis\nStrafstoß"
+                   },
+                   {
+                       "id":  "80d5488f2fe9",
+                       "nr":  266,
+                       "frage":  "Nachdem der Unparteiische zu Spielbeginn das Spiel zum Anstoß freigegeben hat und die Mannschaft den Ball nach vorne spielt, läuft der Spielführer am Schiedsrichter vorbei und beleidigt ihn mit den Worten: \"Pfeif bloß nicht wieder so einen Scheiß, du Depp!\" Daraufhin unterbricht der Unparteiische das Spiel. Wie muss er entscheiden?",
+                       "antwort":  "Feldverweis\nindirekter Freistoß, wo Spieler"
+                   },
+                   {
+                       "id":  "c2c9965ee2cd",
+                       "nr":  267,
+                       "frage":  "Unmittelbar nachdem der Schiedsrichter den Ball zu Spielbeginn mit Pfiff freigegeben hat, dreht sich der Spieler, der zur Ausführung bereitsteht, um und ruft dem Schiedsrichter zu: \"Pfeif bloß nicht wieder so einen Scheiß, du Depp!\" Danach spielt er den Ball zu seinem Mitspieler. Wie entscheidet der Referee?",
+                       "antwort":  "Feldverweis\nWiederholung Anstoß"
+                   },
+                   {
+                       "id":  "f5091d229075",
+                       "nr":  268,
+                       "frage":  "Während des laufenden Spiels werden zwei Senioren-Spieler derselben Mannschaft im Mittelkreis gegeneinander tätlich. Welche Entscheidungen trifft der Schiedsrichter?",
+                       "antwort":  "Feldverweis (2x)\ndirekter Freistoß"
+                   },
+                   {
+                       "id":  "3d13f7b46c7f",
+                       "nr":  269,
+                       "frage":  "Der zum Einwechseln bereitstehende Spieler mit der Nummer 13 und sein zum Spiel gehörender Mitspieler mit der Nr. 7, der gerade in der Coachingzone verletzungsbedingt behandelt wird, werden außerhalb des Spielfelds gegeneinander tätlich. Der Schiedsrichter unterbricht das laufende Spiel. Wie muss er entscheiden?",
+                       "antwort":  "Feldverweis (2x)\nindirekter Freistoß auf der Seitenlinie"
+                   },
+                   {
+                       "id":  "f14f50fe141d",
+                       "nr":  270,
+                       "frage":  "Der Keeper des Heimvereins spielt den Ball bei einer Abstoß-Ausführung mit dem Fuß zu seinem Verteidiger, der am Elfmeterpunkt mittig vor dem Tor steht. Dieser jedoch hat davon nichts bemerkt. Daraufhin läuft ein Stürmer, der zuvor außerhalb des Strafraums stand, nach der Ausführung des Abstoßes hinzu. Als der Torhüter erkennt, dass der Stürmer den Ball nur noch einzuschießen braucht, läuft er dem von ihm gespielten Ball hinterher und schießt ihn mit einer zweiten Berührung ins Seitenaus – unmittelbar bevor der Stürmer zum Torerfolg verwandeln kann. Entscheidungen des Schiedsrichters?",
+                       "antwort":  "Feldverweis\nindirekter Freistoß, wo Doppelberührung"
+                   },
+                   {
+                       "id":  "4a996bf060c2",
+                       "nr":  271,
+                       "frage":  "Der Keeper des Gastvereins fängt im Spiel eine weite Flanke ab und wartet darauf, dass seine Spieler in Position laufen. Da er keine Anspielstation findet, legt er den Ball vor sich und will ihn mit dem Fuß weit in die gegnerische Hälfte spielen. Als er jedoch merkt, dass sich von der Seite ein Gegenspieler nähert, den er zuvor übersehen hat und der den auf dem Boden liegenden Ball nur noch ins Tor schießen muss, springt er in Richtung Ball und hält diesen mit den Händen fest, bevor der Stürmer einschießen kann. Wie entscheidet der Referee?",
+                       "antwort":  "indirekter Freistoß, wo Doppelberührung"
+                   },
+                   {
+                       "id":  "b1a6d151b979",
+                       "nr":  272,
+                       "frage":  "Schuss auf das Tor der Gastmannschaft. Ein Spieler der Heimmannschaft steht zu diesem Zeitpunkt noch im Torraum. Als der Ball auf den Torhüter zufliegt, löst er sich von seiner Stellung im Netzraum und läuft unmittelbar am Torhüter vorbei auf das Spielfeld. Dadurch ist der Torhüter irritiert, allerdings war der Spieler noch zum Zeitpunkt der Schussabgabe im Netzraum im Abseits. Welche Entscheidung trifft der Schiedsrichter?",
+                       "antwort":  "indirekter Freistoß, wo Abseits"
+                   },
+                   {
+                       "id":  "1cc1d9b994ef",
+                       "nr":  273,
+                       "frage":  "Ein Angreifer hat den Torhüter umspielt, doch bevor der Ball die Torlinie überquert, läuft ein Balljunge auf das Spielfeld. Er versucht, den Ball aufzuhalten, trifft ihn auch, kann aber nicht verhindern, dass der Ball trotzdem ins Tor geht. Welche Entscheidung trifft der Schiedsrichter?",
+                       "antwort":  "Tor, Anstoß Balljungen auswechseln, Meldung Spielbericht"
+                   },
+                   {
+                       "id":  "20aa1f5c62b7",
+                       "nr":  274,
+                       "frage":  "Der Schiedsrichter hat das Spiel wegen der Verletzung eines Spielers unterbrochen, ohne dass ein Regelverstoß vorgelegen hat. Nun setzt er das Spiel mit einem Schiedsrichterball fort. Der berechtigte Spieler übernimmt den korrekt ausgeführten Schiedsrichterball, läuft damit wenige Meter in Richtung Strafraum und erzielt ein Tor, ohne dass ein zweiter Spieler den Ball berührt hat. Welche Entscheidung trifft der Schiedsrichter?",
+                       "antwort":  "Abstoß"
+                   },
+                   {
+                       "id":  "279015f248cb",
+                       "nr":  275,
+                       "frage":  "Da sich der Torwart des Heimvereins über einen Gegenspieler ärgert, der sich drei Meter seitlich seines Tores außerhalb des Spielfeldes befindet, wirft er während des laufenden Spiels diesem den zuvor gefangenen Spielball heftig gegen den Kopf. Wie muss der Schiedsrichter in dieser Situation entscheiden?",
+                       "antwort":  "Feldverweis\nStrafstoß"
+                   },
+                   {
+                       "id":  "6493490a18ad",
+                       "nr":  276,
+                       "frage":  "Bei der Ausführung eines direkten Freistoßes verkürzt der verteidigende Spieler den Abstand auf weniger als 9,15 Meter, bevor der Ball im Spiel ist, und verhindert dabei mit einem absichtlichen und strafbaren Handspiel eine gute Angriffssituation des Gegners. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung\ndirekter Freistoß"
+                   },
+                   {
+                       "id":  "76a1edf62a44",
+                       "nr":  277,
+                       "frage":  "Bei einem direkten Freistoß läuft der ausführende Spieler an, stoppt unmittelbar vor dem Ball und täuscht einen Schuss an, indem er ausholt, aber den Fuß hinter dem Ball aufsetzt. Nachdem der Torwart und die Spieler in der Mauer reagiert haben, spielt der Schütze den Ball seitlich zu einem Mitspieler, der diesen dann zum Torerfolg verwandelt. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Tor, Anstoß"
+                   },
+                   {
+                       "id":  "3972e8029c2e",
+                       "nr":  278,
+                       "frage":  "Bei der Ausführung eines direkten Freistoßes etwa 20 Meter vor dem gegnerischen Tor nähert sich ein Angreifer, unmittelbar bevor der Ball ins Spiel gelangt, der Mauer von seitlich außen näher als einen Meter. Bei dem Freistoß wird der Ball nun vom Torwart zum Eckstoß abgewehrt. Wie verhält sich der Schiedsrichter, wenn der hinzu gelaufene Angreifer keine störende Wirkung erzielt hat?",
+                       "antwort":  "Eckstoß"
+                   },
+                   {
+                       "id":  "4e55ec60e99e",
+                       "nr":  279,
+                       "frage":  "Der Schiedsrichter hat aufgrund der Verletzung eines Akteurs das Spiel unterbrochen und setzt es nun mit Schiedsrichterball fort. Als er den Ball aus Brusthöhe im Beisein eines Spielers der Mannschaft, die zuvor in Ballbesitz war, auf den Boden fallen lässt, nähert sich der Gegenspieler mit schnellen Schritten, bevor der Ball den Boden berührt hat, und spielt diesen. Wie muss der Unparteiische im Folgenden entscheiden?",
+                       "antwort":  "Verwarnung\nWiederholung SR-Ball"
+                   },
+                   {
+                       "id":  "7d51ed65f86b",
+                       "nr":  280,
+                       "frage":  "Der Abwehrspieler verkürzt bei einer schnellen Einwurf-Ausführung des Gegners den Abstand zum einwerfenden Spieler auf der Seitenlinie auf weniger als zwei Meter, bevor dieser den Ball ins Spiel gebracht hat, und hält dann den eingeworfenen Ball mit der Brust auf. Wie entscheidet der Unparteiische?",
+                       "antwort":  "Verwarnung\nindirekter Freistoß, wo Ball gespielt"
+                   },
+                   {
+                       "id":  "10a7a6dbbee6",
+                       "nr":  281,
+                       "frage":  "Ein Verteidiger versucht, einen aussichtsreichen Angriff im Bereich der Mittellinie zu unterbinden. Dabei hält er seinen Gegner einen kurzen Moment am Trikot fest. Dieser reißt sich jedoch los, läuft weiter und kann den Angriff fortsetzen. Wie entscheidet der Unparteiische?",
+                       "antwort":  "Weiterspielen"
+                   },
+                   {
+                       "id":  "b7730a7e02fd",
+                       "nr":  282,
+                       "frage":  "Einen aussichtsreichen Angriff versucht ein Verteidiger im Bereich der Mittellinie mit einem rücksichtslosen Fußeinsatz zu verhindern. Da der Stürmer weiterspielen kann, entscheidet der Schiedsrichter auf Vorteil. Was muss der Schiedsrichter in der nächsten Spielunterbrechung tun?",
+                       "antwort":  "Verwarnung in der nächsten Spielunterbrechung"
+                   },
+                   {
+                       "id":  "8bf2c9dc0d6b",
+                       "nr":  283,
+                       "frage":  "Ein Distanzschuss aus 30 Meter Entfernung prallt an die Torlatte. Der Ball platzt und fällt im Torraum zu Boden. Wie und mit wem setzt der Schiedsrichter nach der Unterbrechung das Spiel fort?",
+                       "antwort":  "SR-Ball mit dem Torwart, wo Ball bei Unterbrechung"
+                   },
+                   {
+                       "id":  "20474502ebf1",
+                       "nr":  284,
+                       "frage":  "Der Schiedsrichter entscheidet auf direkten Freistoß etwa 18 Meter vor dem Tor. Der ausführende Spieler bittet den Schiedsrichter, den Abstand der Mauer herzustellen. Als der Schiedsrichter damit beschäftigt ist, führt dieser Spieler den Freistoß schnell aus, schießt den Ball jedoch weit über das Tor. Wie entscheidet der Schiedsrichter?",
+                       "antwort":  "Verwarnung\nWiederholung direkter Freistoß"
+                   },
+                   {
+                       "id":  "dce030667a46",
+                       "nr":  285,
+                       "frage":  "Zu Beginn des Elfmeterschießens hat die Mannschaft A nur noch zehn Spieler zur Verfügung. Mannschaft B darf daraufhin auch ihren schlechtesten Schützen rausnehmen, um numerische Gleichheit bei den Schützen zu erzielen. Jetzt verletzt sich beim zweiten Strafstoß der Torwart der Mannschaft B. Diese Mannschaft hat jedoch ihr Auswechselkontingent schon erschöpft. Darf der zuvor wegen numerischer Gleichheit gestrichene Spieler nun als Torwart agieren und wieder am Elfmeterschießen teilnehmen?",
+                       "antwort":  "Ja."
+                   }
+               ]
+}
